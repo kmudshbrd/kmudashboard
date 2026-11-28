@@ -10,6 +10,11 @@
           "line": "Today"
         },
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "A Taylor Swift Candlelight Experience in Knightdale",
           "where": "Haven Farm · Knightdale",
           "line": "Today"
@@ -37,11 +42,6 @@
         {
           "title": "Fun-Sized Fridays",
           "where": "Saving Grace · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "Holiday Jazz Pop-up Concert",
-          "where": "Village Church Rolesville · Rolesville",
           "line": "Today"
         }
       ]
