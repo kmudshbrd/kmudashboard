@@ -5,23 +5,18 @@
       "label": "Today",
       "items": [
         {
-          "title": "Golden Ticket Hunt: Shop Small Saturday in Durham!",
-          "where": "Durham",
+          "title": "5th Annual Kid's Holiday Craft Fair",
+          "where": "The Halle Cultural Arts Center · Apex",
           "line": "Today"
         },
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "A Motown Christmas",
+          "where": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts · Raleigh",
           "line": "Today"
         },
         {
-          "title": "A Taylor Swift Candlelight Experience in Knightdale",
-          "where": "Haven Farm · Knightdale",
-          "line": "Today"
-        },
-        {
-          "title": "Art Cart",
-          "where": "DCP Academy Pavilion · Cary",
+          "title": "Bean To Bar Chocolate Making Class",
+          "where": "Trugalug Fine Chocolates · Raleigh",
           "line": "Today"
         },
         {
@@ -30,19 +25,24 @@
           "line": "Today"
         },
         {
-          "title": "Crucial Fiya",
-          "where": "Lincoln Theatre · Raleigh",
+          "title": "Handmade Holiday Gifts: Make & Take at Fenton’s Igloo",
+          "where": "The Igloo · Cary",
           "line": "Today"
         },
         {
-          "title": "DUBSGIVING VI: DURTY DUB feat. Sonny Miles, DVNCANBLOOM, SUNSP.T",
-          "where": "The Pour House Music Hall & Record Shop · Raleigh",
+          "title": "Pickleball DUPR Round Robin Day",
+          "where": "Morrisville Aquatics & Fitness Center · Morrisville",
           "line": "Today"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
-          "line": "Today"
+          "title": "Trivia Night",
+          "where": "Fortnight Brewing Company · Wake Forest",
+          "line": "Through Dec 27"
+        },
+        {
+          "title": "Sunday Chill Open Mic at Fainting Goat Taproom",
+          "where": "Fainting Goat Taproom · Fuquay-Varina",
+          "line": "Through Dec 27"
         }
       ]
     },
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "5th Annual Kid's Holiday Craft Fair",
-          "where": "The Halle Cultural Arts Center · Apex",
-          "line": "Sun · Nov 29"
+          "title": "Christmas Together",
+          "where": "Lenovo Center · Raleigh",
+          "line": "Mon · Nov 30"
         },
         {
-          "title": "A Motown Christmas",
-          "where": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts · Raleigh",
-          "line": "Sun · Nov 29"
+          "title": "Dreadnight",
+          "where": "Slim's Dive Bar · Raleigh",
+          "line": "Mon · Nov 30"
         },
         {
-          "title": "Bean To Bar Chocolate Making Class",
-          "where": "Trugalug Fine Chocolates · Raleigh",
-          "line": "Sun · Nov 29"
+          "title": "Tinsel Tavern: Holiday Mixology",
+          "where": "Cary",
+          "line": "Mon · Nov 30"
         },
         {
-          "title": "Handmade Holiday Gifts: Make & Take at Fenton’s Igloo",
-          "where": "The Igloo · Cary",
-          "line": "Sun · Nov 29"
+          "title": "Fired Up Trivia",
+          "where": "Sports & Social · Cary",
+          "line": "Mon · Nov 30"
         },
         {
-          "title": "Holiday Pottery Painting with Cozy Panda",
-          "where": "South Line Brewing Co · Cary",
-          "line": "Sun · Nov 29"
+          "title": "Open Mic Night in the Barn",
+          "where": "Haven of Knightdale · Knightdale",
+          "line": "Tue · Dec 1"
         },
         {
-          "title": "Pickleball DUPR Round Robin Day",
-          "where": "Morrisville Aquatics & Fitness Center · Morrisville",
-          "line": "Sun · Nov 29"
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Tue · Dec 1"
         },
         {
-          "title": "Trivia Night",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Nov 29 – Dec 27"
+          "title": "Intro to Cross Stitching",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Dec 1 – Dec 8"
         },
         {
-          "title": "Sunday Chill Open Mic at Fainting Goat Taproom",
-          "where": "Fainting Goat Taproom · Fuquay-Varina",
-          "line": "Nov 29 – Dec 27"
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Dec 1 – Dec 29"
         }
       ]
     },
@@ -103,12 +103,7 @@
           "title": "Skip the Small Talk Night at Atomic Clock Brewing",
           "where": "Durham",
           "line": "Mon · Dec 14"
-        }
-      ]
-    },
-    {
-      "label": "This Year",
-      "items": [
+        },
         {
           "title": "Celebrating Kwanzaa",
           "where": "Cary Arts Center · Cary",
@@ -120,6 +115,10 @@
           "line": "Dec 30 – Jan 2"
         }
       ]
+    },
+    {
+      "label": "This Year",
+      "items": []
     }
   ]
 }
