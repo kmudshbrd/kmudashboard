@@ -45,6 +45,11 @@
       "label": "This Week",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Tue · Dec 1"
+        },
+        {
           "title": "Calligraphy Christmas Card",
           "where": "DCP Academy Pavilion · Cary",
           "line": "Tue · Dec 1"
@@ -78,11 +83,6 @@
           "title": "Santa Paws- Fenton 2026",
           "where": "The Backyard · Cary",
           "line": "Dec 1 – Dec 8"
-        },
-        {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
-          "line": "Dec 1 – Dec 29"
         }
       ]
     },
