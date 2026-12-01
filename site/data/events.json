@@ -5,39 +5,44 @@
       "label": "Today",
       "items": [
         {
-          "title": "Christmas Together",
-          "where": "Lenovo Center · Raleigh",
+          "title": "FestiBull of Lights",
+          "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Dreadnight",
+          "title": "Calligraphy Christmas Card",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Today"
+        },
+        {
+          "title": "Carl Banks",
           "where": "Slim's Dive Bar · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Tinsel Tavern: Holiday Mixology",
-          "where": "Cary",
+          "title": "Cocktail Class at Boatman Spirits - Make It Sparkle",
+          "where": "Boatman Spirits Co. · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Fired Up Trivia",
-          "where": "Sports & Social · Cary",
+          "title": "Open Mic Night in the Barn",
+          "where": "Haven of Knightdale · Knightdale",
           "line": "Today"
         },
         {
-          "title": "Lake Myra Christmas Lights",
-          "where": "Wendell",
-          "line": "Through Dec 31"
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Today"
         },
         {
-          "title": "Fantasy Lake Christmas",
-          "where": "Fantasy Lake Adventure Park · Wake Forest",
-          "line": "Through Jan 1"
+          "title": "Intro to Cross Stitching",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Through Dec 8"
         },
         {
-          "title": "Piper Lights",
-          "where": "Wake Forest",
-          "line": "Through Jan 1"
+          "title": "Santa Paws- Fenton 2026",
+          "where": "The Backyard · Cary",
+          "line": "Through Dec 8"
         }
       ]
     },
@@ -45,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
-          "line": "Tue · Dec 1"
+          "title": "Arthur Erickson: Beauty Between the Lines",
+          "where": "The Rialto Theatre · Raleigh",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Calligraphy Christmas Card",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Tue · Dec 1"
+          "title": "Champagne & Friends",
+          "where": "The Loading Dock · Raleigh",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Carl Banks",
-          "where": "Slim's Dive Bar · Raleigh",
-          "line": "Tue · Dec 1"
+          "title": "Craft Night: Mini Book Ornaments",
+          "where": "Page 158 Books · Wake Forest",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Cocktail Class at Boatman Spirits - Make It Sparkle",
-          "where": "Boatman Spirits Co. · Raleigh",
-          "line": "Tue · Dec 1"
+          "title": "Morrisville Santa Calls 2026",
+          "where": "Town of Morrisville · Morrisville",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Open Mic Night in the Barn",
-          "where": "Haven of Knightdale · Knightdale",
-          "line": "Tue · Dec 1"
+          "title": "Tai Chi: Downtown Cary Park",
+          "where": "DCP Gathering House · Cary",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Run Club Farmhouse Cafe",
-          "where": "Farmhouse Cafe · Wendell",
-          "line": "Tue · Dec 1"
+          "title": "The Hunger Games Trivia Night",
+          "where": "Southern Peak Brewery · Apex",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Intro to Cross Stitching",
-          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Dec 1 – Dec 8"
+          "title": "Fired Up Trivia",
+          "where": "Sports & Social · Cary",
+          "line": "Wed · Dec 2"
         },
         {
-          "title": "Santa Paws- Fenton 2026",
-          "where": "The Backyard · Cary",
-          "line": "Dec 1 – Dec 8"
+          "title": "Free Wednesday Night Movie",
+          "where": "The Halle Cultural Arts Center · Apex",
+          "line": "Wed · Dec 2"
         }
       ]
     },
