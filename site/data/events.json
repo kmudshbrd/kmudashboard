@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
+          "title": "ATC Holiday Sip, Stroll, and Shop",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "90’s/Y2K SKATE PARTY",
-          "where": "Durham",
+          "title": "19th Annual St. Nicholas European Christmas Market",
+          "where": "Agri-Supply Exposition Center at North Carolina State Fairgrounds · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Alex Gorge",
-          "where": "Goodnights Comedy Club · Raleigh",
+          "title": "A First Friday Party with Justin Bodega at Bitter Social",
+          "where": "Bitter Social · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Audio Description Tour of Ancient Nubia",
-          "where": "North Carolina Museum of Art · Raleigh",
+          "title": "A Night of Soul & Jazz: Winter Vibes",
+          "where": "Bond Brothers Eastside · Cary",
           "line": "Today"
         },
         {
-          "title": "Author Event: Scott Gould",
-          "where": "Page 158 Books · Wake Forest",
+          "title": "Apex Tree Lighting Ceremony",
+          "where": "Town of Apex · Apex",
           "line": "Today"
         },
         {
-          "title": "Fuquay-Varina Tree Lighting",
-          "where": "Vance Street parking lot · Fuquay-Varina",
+          "title": "First Fridays in Fuquay-Varina 2026",
+          "where": "Fuquay-Varina Downtown · Fuquay-Varina",
           "line": "Today"
         },
         {
-          "title": "Legacy of Jazz: My Favorite Things",
-          "where": "The Cary Theater · Cary",
+          "title": "Fun-Sized Fridays",
+          "where": "Saving Grace · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Santi Espinosa: ME Time (English/Spanish Show)",
-          "where": "Raleigh Improv · Cary",
+          "title": "Knightdale Tree Lighting",
+          "where": "Knightdale Station Park · Knightdale",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "ATC Holiday Sip, Stroll, and Shop",
+          "title": "Sincerely Yours, Pauli Murray by Common Woman Chorus",
           "where": "Durham",
-          "line": "Fri · Dec 4"
+          "line": "Sat · Dec 5"
         },
         {
-          "title": "19th Annual St. Nicholas European Christmas Market",
-          "where": "Agri-Supply Exposition Center at North Carolina State Fairgrounds · Raleigh",
-          "line": "Fri · Dec 4"
+          "title": "Scandinavian Christmas Fair 2026",
+          "where": "Kerr Scott Building at North Carolina State Fairgrounds · Raleigh",
+          "line": "Sat · Dec 5"
         },
         {
-          "title": "A First Friday Party with Justin Bodega at Bitter Social",
-          "where": "Bitter Social · Raleigh",
-          "line": "Fri · Dec 4"
-        },
-        {
-          "title": "A Night of Soul & Jazz: Winter Vibes",
+          "title": "13IRTHMARK",
           "where": "Bond Brothers Eastside · Cary",
-          "line": "Fri · Dec 4"
+          "line": "Sat · Dec 5"
         },
         {
-          "title": "Apex Tree Lighting Ceremony",
-          "where": "Town of Apex · Apex",
-          "line": "Fri · Dec 4"
+          "title": "2026 Jingle Bell Run",
+          "where": "The Backyard · Cary",
+          "line": "Sat · Dec 5"
         },
         {
-          "title": "First Fridays in Fuquay-Varina 2026",
-          "where": "Fuquay-Varina Downtown · Fuquay-Varina",
-          "line": "Fri · Dec 4"
+          "title": "8 Track Minds Live",
+          "where": "Tap Yard Raleigh · Raleigh",
+          "line": "Sat · Dec 5"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
-          "line": "Fri · Dec 4"
+          "title": "An Evening with Nixon, Williams & Gage",
+          "where": "The Wake Forest Listening Room · Wake Forest",
+          "line": "Sat · Dec 5"
         },
         {
-          "title": "Knightdale Tree Lighting",
-          "where": "Knightdale Station Park · Knightdale",
-          "line": "Fri · Dec 4"
+          "title": "Bi-Monthly Litter Sweep",
+          "where": "Rolesville",
+          "line": "Sat · Dec 5"
+        },
+        {
+          "title": "Candlelight: Coldplay & Imagine Dragons",
+          "where": "The Historic Wakefield Barn · Wake Forest",
+          "line": "Sat · Dec 5"
         }
       ]
     },
