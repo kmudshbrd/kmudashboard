@@ -10,6 +10,11 @@
           "line": "Today"
         },
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "19th Annual St. Nicholas European Christmas Market",
           "where": "Agri-Supply Exposition Center at North Carolina State Fairgrounds · Raleigh",
           "line": "Today"
@@ -37,11 +42,6 @@
         {
           "title": "Fun-Sized Fridays",
           "where": "Saving Grace · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "Knightdale Tree Lighting",
-          "where": "Knightdale Station Park · Knightdale",
           "line": "Today"
         }
       ]
