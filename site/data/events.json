@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "ATC Holiday Sip, Stroll, and Shop",
+          "title": "Sincerely Yours, Pauli Murray by Common Woman Chorus",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "Scandinavian Christmas Fair 2026",
+          "where": "Kerr Scott Building at North Carolina State Fairgrounds · Raleigh",
           "line": "Today"
         },
         {
-          "title": "19th Annual St. Nicholas European Christmas Market",
-          "where": "Agri-Supply Exposition Center at North Carolina State Fairgrounds · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "A First Friday Party with Justin Bodega at Bitter Social",
-          "where": "Bitter Social · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "A Night of Soul & Jazz: Winter Vibes",
+          "title": "13IRTHMARK",
           "where": "Bond Brothers Eastside · Cary",
           "line": "Today"
         },
         {
-          "title": "Apex Tree Lighting Ceremony",
-          "where": "Town of Apex · Apex",
+          "title": "2026 Jingle Bell Run",
+          "where": "The Backyard · Cary",
           "line": "Today"
         },
         {
-          "title": "First Fridays in Fuquay-Varina 2026",
-          "where": "Fuquay-Varina Downtown · Fuquay-Varina",
+          "title": "8 Track Minds Live",
+          "where": "Tap Yard Raleigh · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
+          "title": "An Evening with Nixon, Williams & Gage",
+          "where": "The Wake Forest Listening Room · Wake Forest",
+          "line": "Today"
+        },
+        {
+          "title": "Bi-Monthly Litter Sweep",
+          "where": "Rolesville",
+          "line": "Today"
+        },
+        {
+          "title": "Candlelight: Coldplay & Imagine Dragons",
+          "where": "The Historic Wakefield Barn · Wake Forest",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Sincerely Yours, Pauli Murray by Common Woman Chorus",
-          "where": "Durham",
-          "line": "Sat · Dec 5"
+          "title": "34th Annual Boylan Heights Artwalk",
+          "where": "Boylan Heights ArtWalk · Raleigh",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "Scandinavian Christmas Fair 2026",
-          "where": "Kerr Scott Building at North Carolina State Fairgrounds · Raleigh",
-          "line": "Sat · Dec 5"
+          "title": "A Peter Rabbit Christmas 2026",
+          "where": "Downtown Cary Park · Cary",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "13IRTHMARK",
-          "where": "Bond Brothers Eastside · Cary",
-          "line": "Sat · Dec 5"
+          "title": "An Evening with John Cusack and a Special Screening of Say Anything",
+          "where": "Memorial Auditorium at Martin Marietta Center for the Performing Arts · Raleigh",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "2026 Jingle Bell Run",
-          "where": "The Backyard · Cary",
-          "line": "Sat · Dec 5"
+          "title": "Brunch with Santa 2026",
+          "where": "Peck & Plume · Cary",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "8 Track Minds Live",
-          "where": "Tap Yard Raleigh · Raleigh",
-          "line": "Sat · Dec 5"
+          "title": "Chanukah Festival",
+          "where": "Apex Senior Center · Apex",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "An Evening with Nixon, Williams & Gage",
-          "where": "The Wake Forest Listening Room · Wake Forest",
-          "line": "Sat · Dec 5"
+          "title": "Fuquay-Varina Christmas Parade 2026",
+          "where": "Fuquay-Varina",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "Bi-Monthly Litter Sweep",
-          "where": "Rolesville",
-          "line": "Sat · Dec 5"
+          "title": "Modern Calligraphy & Gift Tag Lettering for Beginners",
+          "where": "Local Time Brewing · Holly Springs",
+          "line": "Sun · Dec 6"
         },
         {
-          "title": "Candlelight: Coldplay & Imagine Dragons",
-          "where": "The Historic Wakefield Barn · Wake Forest",
-          "line": "Sat · Dec 5"
+          "title": "Stained Glass Moravian Star",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Sun · Dec 6"
         }
       ]
     },
@@ -95,14 +95,14 @@
       "label": "This Month",
       "items": [
         {
-          "title": "Holiday Parade with the Visitor Info Center",
-          "where": "Durham",
-          "line": "Sat · Dec 12"
-        },
-        {
           "title": "Skip the Small Talk Night at Atomic Clock Brewing",
           "where": "Durham",
           "line": "Mon · Dec 14"
+        },
+        {
+          "title": "The Nutcracker",
+          "where": "Durham",
+          "line": "Wed · Dec 23"
         }
       ]
     },
