@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "Sincerely Yours, Pauli Murray by Common Woman Chorus",
-          "where": "Durham",
+          "title": "34th Annual Boylan Heights Artwalk",
+          "where": "Boylan Heights ArtWalk · Raleigh",
           "line": "Today"
         },
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "A Peter Rabbit Christmas 2026",
+          "where": "Downtown Cary Park · Cary",
           "line": "Today"
         },
         {
-          "title": "Scandinavian Christmas Fair 2026",
-          "where": "Kerr Scott Building at North Carolina State Fairgrounds · Raleigh",
+          "title": "An Evening with John Cusack and a Special Screening of Say Anything",
+          "where": "Memorial Auditorium at Martin Marietta Center for the Performing Arts · Raleigh",
           "line": "Today"
         },
         {
-          "title": "13IRTHMARK",
-          "where": "Bond Brothers Eastside · Cary",
+          "title": "Brunch with Santa 2026",
+          "where": "Peck & Plume · Cary",
           "line": "Today"
         },
         {
-          "title": "2026 Jingle Bell Run",
-          "where": "The Backyard · Cary",
+          "title": "Chanukah Festival",
+          "where": "Apex Senior Center · Apex",
           "line": "Today"
         },
         {
-          "title": "8 Track Minds Live",
-          "where": "Tap Yard Raleigh · Raleigh",
+          "title": "Fuquay-Varina Christmas Parade 2026",
+          "where": "Fuquay-Varina",
           "line": "Today"
         },
         {
-          "title": "An Evening with Nixon, Williams & Gage",
-          "where": "The Wake Forest Listening Room · Wake Forest",
+          "title": "Modern Calligraphy & Gift Tag Lettering for Beginners",
+          "where": "Local Time Brewing · Holly Springs",
           "line": "Today"
         },
         {
-          "title": "Bi-Monthly Litter Sweep",
-          "where": "Rolesville",
+          "title": "Stained Glass Moravian Star",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "34th Annual Boylan Heights Artwalk",
-          "where": "Boylan Heights ArtWalk · Raleigh",
-          "line": "Sun · Dec 6"
+          "title": "Christmas Plant Bingo",
+          "where": "Crooked Hammock Brewery · Raleigh",
+          "line": "Mon · Dec 7"
         },
         {
-          "title": "A Peter Rabbit Christmas 2026",
-          "where": "Downtown Cary Park · Cary",
-          "line": "Sun · Dec 6"
+          "title": "Community Christmas Dinner 2026",
+          "where": "The Forks Cafeteria · Wake Forest",
+          "line": "Mon · Dec 7"
         },
         {
-          "title": "An Evening with John Cusack and a Special Screening of Say Anything",
-          "where": "Memorial Auditorium at Martin Marietta Center for the Performing Arts · Raleigh",
-          "line": "Sun · Dec 6"
+          "title": "Downtown Cary Park Hanukkah Menorah Lighting",
+          "where": "DCP Great Lawn Pavilion · Cary",
+          "line": "Mon · Dec 7"
         },
         {
-          "title": "Brunch with Santa 2026",
-          "where": "Peck & Plume · Cary",
-          "line": "Sun · Dec 6"
+          "title": "Floral Arranging Workshop",
+          "where": "The Loading Dock - 1053 · Raleigh",
+          "line": "Mon · Dec 7"
         },
         {
-          "title": "Chanukah Festival",
-          "where": "Apex Senior Center · Apex",
-          "line": "Sun · Dec 6"
-        },
-        {
-          "title": "Fuquay-Varina Christmas Parade 2026",
-          "where": "Fuquay-Varina",
-          "line": "Sun · Dec 6"
-        },
-        {
-          "title": "Modern Calligraphy & Gift Tag Lettering for Beginners",
-          "where": "Local Time Brewing · Holly Springs",
-          "line": "Sun · Dec 6"
-        },
-        {
-          "title": "Stained Glass Moravian Star",
+          "title": "Night Photography Workshop",
           "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Sun · Dec 6"
+          "line": "Mon · Dec 7"
+        },
+        {
+          "title": "Rolesville Tree Lighting",
+          "where": "Redford Place Park · Rolesville",
+          "line": "Mon · Dec 7"
+        },
+        {
+          "title": "Tinsel Tavern: Holiday Paint & Sip",
+          "where": "Cary",
+          "line": "Mon · Dec 7"
+        },
+        {
+          "title": "Music Bingo Monday",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Dec 7 – Dec 21"
         }
       ]
     },
