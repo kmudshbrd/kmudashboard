@@ -1,39 +1,39 @@
 {
-  "temp": 70.0,
-  "desc": "Overcast, feels like 70°. Rain likely around 03:00.",
-  "aqi": 62,
-  "aqiLabel": "Moderate",
+  "temp": 62.8,
+  "desc": "Mostly clear, feels like 60°.",
+  "aqi": 31,
+  "aqiLabel": "Good",
   "sunrise": "07:11",
   "sunset": "17:00",
   "hours": [
     {
-      "h": "03h",
+      "h": "18h",
       "icon": "☁︎",
-      "t": 70.1,
-      "p": 56
-    },
-    {
-      "h": "06h",
-      "icon": "☁︎",
-      "t": 69.7,
-      "p": 17
-    },
-    {
-      "h": "09h",
-      "icon": "☁︎",
-      "t": 68.6,
-      "p": 14
-    },
-    {
-      "h": "12h",
-      "icon": "☀︎",
-      "t": 66.0,
+      "t": 54.8,
       "p": 0
     },
     {
-      "h": "15h",
+      "h": "21h",
       "icon": "☀︎",
-      "t": 60.7,
+      "t": 47.9,
+      "p": 0
+    },
+    {
+      "h": "00h",
+      "icon": "☀︎",
+      "t": 44.9,
+      "p": 0
+    },
+    {
+      "h": "03h",
+      "icon": "☀︎",
+      "t": 41.9,
+      "p": 0
+    },
+    {
+      "h": "06h",
+      "icon": "☀︎",
+      "t": 39.1,
       "p": 0
     }
   ]
