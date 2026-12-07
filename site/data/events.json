@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
+          "title": "Gingerbread House Decorating",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "34th Annual Boylan Heights Artwalk",
-          "where": "Boylan Heights ArtWalk · Raleigh",
+          "title": "Christmas Plant Bingo",
+          "where": "Crooked Hammock Brewery · Raleigh",
           "line": "Today"
         },
         {
-          "title": "A Peter Rabbit Christmas 2026",
-          "where": "Downtown Cary Park · Cary",
+          "title": "Community Christmas Dinner 2026",
+          "where": "The Forks Cafeteria · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "An Evening with John Cusack and a Special Screening of Say Anything",
-          "where": "Memorial Auditorium at Martin Marietta Center for the Performing Arts · Raleigh",
+          "title": "Downtown Cary Park Hanukkah Menorah Lighting",
+          "where": "DCP Great Lawn Pavilion · Cary",
           "line": "Today"
         },
         {
-          "title": "Brunch with Santa 2026",
-          "where": "Peck & Plume · Cary",
+          "title": "Floral Arranging Workshop",
+          "where": "The Loading Dock - 1053 · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Chanukah Festival",
-          "where": "Apex Senior Center · Apex",
+          "title": "Night Photography Workshop",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Fuquay-Varina Christmas Parade 2026",
-          "where": "Fuquay-Varina",
+          "title": "Rolesville Tree Lighting",
+          "where": "Redford Place Park · Rolesville",
           "line": "Today"
         },
         {
-          "title": "Modern Calligraphy & Gift Tag Lettering for Beginners",
-          "where": "Local Time Brewing · Holly Springs",
+          "title": "Tinsel Tavern: Holiday Paint & Sip",
+          "where": "Cary",
           "line": "Today"
         }
       ]
@@ -50,55 +50,50 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Gingerbread House Decorating",
-          "where": "Durham",
-          "line": "Mon · Dec 7"
+          "title": "12th Annual Winter Concert",
+          "where": "Friendship Chapel Baptist Church · Wake Forest",
+          "line": "Tue · Dec 8"
         },
         {
-          "title": "Christmas Plant Bingo",
-          "where": "Crooked Hammock Brewery · Raleigh",
-          "line": "Mon · Dec 7"
+          "title": "Concert Singers of Cary presents Holiday Pops 2026",
+          "where": "Cary Arts Center · Cary",
+          "line": "Tue · Dec 8"
         },
         {
-          "title": "Community Christmas Dinner 2026",
-          "where": "The Forks Cafeteria · Wake Forest",
-          "line": "Mon · Dec 7"
+          "title": "Craft & Chat",
+          "where": "Cary Regional Library · Cary",
+          "line": "Tue · Dec 8"
         },
         {
-          "title": "Downtown Cary Park Hanukkah Menorah Lighting",
-          "where": "DCP Great Lawn Pavilion · Cary",
-          "line": "Mon · Dec 7"
+          "title": "Dinner with Santa at Ruckus — Apex",
+          "where": "Ruckus Pizza, Pasta, & Spirits - Apex · Apex",
+          "line": "Tue · Dec 8"
         },
         {
-          "title": "Floral Arranging Workshop",
-          "where": "The Loading Dock - 1053 · Raleigh",
-          "line": "Mon · Dec 7"
+          "title": "Eyes of Salt / Chained / Degradation / Anticipate",
+          "where": "KINGS · Raleigh",
+          "line": "Tue · Dec 8"
         },
         {
-          "title": "Night Photography Workshop",
+          "title": "Flutastix Winter Concert",
+          "where": "Carswell Concert Hall · Raleigh",
+          "line": "Tue · Dec 8"
+        },
+        {
+          "title": "Intro to Cross Stitching",
           "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Mon · Dec 7"
+          "line": "Tue · Dec 8"
         },
         {
-          "title": "Rolesville Tree Lighting",
-          "where": "Redford Place Park · Rolesville",
-          "line": "Mon · Dec 7"
-        },
-        {
-          "title": "Tinsel Tavern: Holiday Paint & Sip",
-          "where": "Cary",
-          "line": "Mon · Dec 7"
+          "title": "Apex Mahjong Club",
+          "where": "Southern Peak Brewery · Apex",
+          "line": "Tue · Dec 8"
         }
       ]
     },
     {
       "label": "This Month",
       "items": [
-        {
-          "title": "Skip the Small Talk Night at Atomic Clock Brewing",
-          "where": "Durham",
-          "line": "Mon · Dec 14"
-        },
         {
           "title": "Supper Club Cinema",
           "where": "Durham",
