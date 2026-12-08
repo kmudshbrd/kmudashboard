@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "Gingerbread House Decorating",
+          "title": "FestiBull of Lights",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Christmas Plant Bingo",
-          "where": "Crooked Hammock Brewery · Raleigh",
+          "title": "12th Annual Winter Concert",
+          "where": "Friendship Chapel Baptist Church · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Community Christmas Dinner 2026",
-          "where": "The Forks Cafeteria · Wake Forest",
+          "title": "Concert Singers of Cary presents Holiday Pops 2026",
+          "where": "Cary Arts Center · Cary",
           "line": "Today"
         },
         {
-          "title": "Downtown Cary Park Hanukkah Menorah Lighting",
-          "where": "DCP Great Lawn Pavilion · Cary",
+          "title": "Craft & Chat",
+          "where": "Cary Regional Library · Cary",
           "line": "Today"
         },
         {
-          "title": "Floral Arranging Workshop",
-          "where": "The Loading Dock - 1053 · Raleigh",
+          "title": "Dinner with Santa at Ruckus — Apex",
+          "where": "Ruckus Pizza, Pasta, & Spirits - Apex · Apex",
           "line": "Today"
         },
         {
-          "title": "Night Photography Workshop",
+          "title": "Eyes of Salt / Chained / Degradation / Anticipate",
+          "where": "KINGS · Raleigh",
+          "line": "Today"
+        },
+        {
+          "title": "Flutastix Winter Concert",
+          "where": "Carswell Concert Hall · Raleigh",
+          "line": "Today"
+        },
+        {
+          "title": "Intro to Cross Stitching",
           "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "Rolesville Tree Lighting",
-          "where": "Redford Place Park · Rolesville",
-          "line": "Today"
-        },
-        {
-          "title": "Tinsel Tavern: Holiday Paint & Sip",
-          "where": "Cary",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
-          "line": "Tue · Dec 8"
+          "title": "Artful Story Time: Happy Hanukkah!",
+          "where": "North Carolina Museum of Art · Raleigh",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "12th Annual Winter Concert",
-          "where": "Friendship Chapel Baptist Church · Wake Forest",
-          "line": "Tue · Dec 8"
+          "title": "Festive Winter Wreath Making",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "Concert Singers of Cary presents Holiday Pops 2026",
-          "where": "Cary Arts Center · Cary",
-          "line": "Tue · Dec 8"
+          "title": "Holiday Tradition and Connections to the Holidays",
+          "where": "DCP Guest Services · Cary",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "Craft & Chat",
-          "where": "Cary Regional Library · Cary",
-          "line": "Tue · Dec 8"
+          "title": "Marbles Sensory Friendly Playtime",
+          "where": "Marbles Kids Museum · Raleigh",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "Dinner with Santa at Ruckus — Apex",
-          "where": "Ruckus Pizza, Pasta, & Spirits - Apex · Apex",
-          "line": "Tue · Dec 8"
+          "title": "Sensory-Friendly Winter Rides at New Hope Valley Railway",
+          "where": "North Carolina Railway Museum & New Hope Valley Railway · New Hill",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "Eyes of Salt / Chained / Degradation / Anticipate",
-          "where": "KINGS · Raleigh",
-          "line": "Tue · Dec 8"
+          "title": "Understanding MyChart Patient Portal",
+          "where": "Morrisville Senior Center · Morrisville",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "Flutastix Winter Concert",
-          "where": "Carswell Concert Hall · Raleigh",
-          "line": "Tue · Dec 8"
+          "title": "The Gnome Knows Trivia - Norse Brewing Longhouse Zebulon",
+          "where": "Norse Brewing Longhouse Zebulon · Zebulon",
+          "line": "Wed · Dec 9"
         },
         {
-          "title": "Intro to Cross Stitching",
-          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Tue · Dec 8"
+          "title": "Music Bingo",
+          "where": "Fortnight Brewing Company · Wake Forest",
+          "line": "Dec 9 – Dec 30"
         }
       ]
     },
