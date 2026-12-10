@@ -5,6 +5,11 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "Artful Story Time: Happy Hanukkah!",
           "where": "North Carolina Museum of Art · Raleigh",
           "line": "Today"
@@ -38,11 +43,6 @@
           "title": "The Gnome Knows Trivia - Norse Brewing Longhouse Zebulon",
           "where": "Norse Brewing Longhouse Zebulon · Zebulon",
           "line": "Today"
-        },
-        {
-          "title": "Snowman Stroll on Salem",
-          "where": "Town of Apex Welcome Center · Apex",
-          "line": "Through Dec 13"
         }
       ]
     },
@@ -98,6 +98,11 @@
           "title": "Supper Club Cinema",
           "where": "Durham",
           "line": "Fri · Dec 18"
+        },
+        {
+          "title": "The Nutcracker",
+          "where": "Durham",
+          "line": "Wed · Dec 23"
         }
       ]
     },
