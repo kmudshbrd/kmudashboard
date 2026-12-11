@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "A Very Burton X-Mas! Drag & Burlesque Show",
+          "where": "Chapel of Bones · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Etienne Charles' Creole Christmas",
-          "where": "Durham",
-          "line": "Today"
-        },
-        {
-          "title": "An Evening with Chatham Rabbits",
+          "title": "An Evening with Sarah Siskind",
           "where": "The Wake Forest Listening Room · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Cocktails in the Courtyard with Kris Kringle",
-          "where": "Oberlin Hotel Raleigh · Raleigh",
+          "title": "DJ Lincoln",
+          "where": "Tin Roof Raleigh · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Dakota Proctor",
-          "where": "Slim's Dive Bar · Raleigh",
+          "title": "Fun-Sized Fridays",
+          "where": "Saving Grace · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Dinner with Santa at Ruckus — Cary",
-          "where": "Ruckus Pizza, Pasta, & Spirits - Cary Tryon Village · Cary",
+          "title": "Holiday Paint & Sip & Charcuterie Night",
+          "where": "Carolina Brewing Co - Wendell · Wendell",
           "line": "Today"
         },
         {
-          "title": "Gingerbread Decorating Competition",
-          "where": "Apex Senior Center · Apex",
+          "title": "Mistletoe Sip n’ Stroll",
+          "where": "Fenton · Cary",
           "line": "Today"
         },
         {
-          "title": "Morrisville Menorah Lighting",
-          "where": "Indian Creek Trailhead · Morrisville",
+          "title": "My Favorite Things featuing Shana Tucker and the Christian Tamburr Trio",
+          "where": "Garner Performing Arts Center · Garner",
+          "line": "Today"
+        },
+        {
+          "title": "NCAA Men's College Cup - Semifinals",
+          "where": "WakeMed Soccer Park · Cary",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "A Very Burton X-Mas! Drag & Burlesque Show",
+          "title": "Holiday Parade with the Visitor Info Center",
+          "where": "Durham",
+          "line": "Sat · Dec 12"
+        },
+        {
+          "title": "Candlelight: Christmas Carols on Strings",
+          "where": "Durham",
+          "line": "Sat · Dec 12"
+        },
+        {
+          "title": "30th Anniversary Scholarship Gala - Pearls of Elegance 30 Years of Delta Distinction",
+          "where": "Wake County Shrine Club · Raleigh",
+          "line": "Sat · Dec 12"
+        },
+        {
+          "title": "6th Annual Holiday Market & Photos with Santa",
+          "where": "New Hill Community Center · New Hill",
+          "line": "Sat · Dec 12"
+        },
+        {
+          "title": "A Green Jello Kiff-Mas w/ The Poonhounds & The Locks",
           "where": "Chapel of Bones · Raleigh",
-          "line": "Fri · Dec 11"
+          "line": "Sat · Dec 12"
         },
         {
-          "title": "An Evening with Sarah Siskind",
-          "where": "The Wake Forest Listening Room · Wake Forest",
-          "line": "Fri · Dec 11"
+          "title": "Cary Jaycees Christmas Parade 2026",
+          "where": "Downtown Cary Park · Cary",
+          "line": "Sat · Dec 12"
         },
         {
-          "title": "DJ Lincoln",
-          "where": "Tin Roof Raleigh · Raleigh",
-          "line": "Fri · Dec 11"
+          "title": "Christmas Parade",
+          "where": "Knightdale Station Park · Knightdale",
+          "line": "Sat · Dec 12"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
-          "line": "Fri · Dec 11"
-        },
-        {
-          "title": "Holiday Paint & Sip & Charcuterie Night",
-          "where": "Carolina Brewing Co - Wendell · Wendell",
-          "line": "Fri · Dec 11"
-        },
-        {
-          "title": "Mistletoe Sip n’ Stroll",
-          "where": "Fenton · Cary",
-          "line": "Fri · Dec 11"
-        },
-        {
-          "title": "My Favorite Things featuing Shana Tucker and the Christian Tamburr Trio",
-          "where": "Garner Performing Arts Center · Garner",
-          "line": "Fri · Dec 11"
-        },
-        {
-          "title": "NCAA Men's College Cup - Semifinals",
-          "where": "WakeMed Soccer Park · Cary",
-          "line": "Fri · Dec 11"
+          "title": "Grinch Candy Cane Hunt 2026",
+          "where": "Fred G. Bond Metro Park and Boathouse · Cary",
+          "line": "Sat · Dec 12"
         }
       ]
     },
@@ -95,14 +95,14 @@
       "label": "This Month",
       "items": [
         {
-          "title": "Supper Club Cinema",
-          "where": "Durham",
-          "line": "Fri · Dec 18"
-        },
-        {
           "title": "The Nutcracker",
           "where": "Durham",
           "line": "Wed · Dec 23"
+        },
+        {
+          "title": "The Hip Hop Nutcracker",
+          "where": "Durham",
+          "line": "Sun · Dec 27"
         }
       ]
     },
