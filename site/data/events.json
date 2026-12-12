@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "A Very Burton X-Mas! Drag & Burlesque Show",
+          "title": "Holiday Parade with the Visitor Info Center",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
+          "title": "Candlelight: Christmas Carols on Strings",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
+          "title": "30th Anniversary Scholarship Gala - Pearls of Elegance 30 Years of Delta Distinction",
+          "where": "Wake County Shrine Club · Raleigh",
+          "line": "Today"
+        },
+        {
+          "title": "6th Annual Holiday Market & Photos with Santa",
+          "where": "New Hill Community Center · New Hill",
+          "line": "Today"
+        },
+        {
+          "title": "A Green Jello Kiff-Mas w/ The Poonhounds & The Locks",
           "where": "Chapel of Bones · Raleigh",
           "line": "Today"
         },
         {
-          "title": "An Evening with Sarah Siskind",
-          "where": "The Wake Forest Listening Room · Wake Forest",
+          "title": "Cary Jaycees Christmas Parade 2026",
+          "where": "Downtown Cary Park · Cary",
           "line": "Today"
         },
         {
-          "title": "DJ Lincoln",
-          "where": "Tin Roof Raleigh · Raleigh",
+          "title": "Christmas Parade",
+          "where": "Knightdale Station Park · Knightdale",
           "line": "Today"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "Holiday Paint & Sip & Charcuterie Night",
-          "where": "Carolina Brewing Co - Wendell · Wendell",
-          "line": "Today"
-        },
-        {
-          "title": "Mistletoe Sip n’ Stroll",
-          "where": "Fenton · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "My Favorite Things featuing Shana Tucker and the Christian Tamburr Trio",
-          "where": "Garner Performing Arts Center · Garner",
-          "line": "Today"
-        },
-        {
-          "title": "NCAA Men's College Cup - Semifinals",
-          "where": "WakeMed Soccer Park · Cary",
+          "title": "Grinch Candy Cane Hunt 2026",
+          "where": "Fred G. Bond Metro Park and Boathouse · Cary",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Holiday Parade with the Visitor Info Center",
+          "title": "Cookies & Crafts with Santa",
           "where": "Durham",
-          "line": "Sat · Dec 12"
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "Candlelight: Christmas Carols on Strings",
-          "where": "Durham",
-          "line": "Sat · Dec 12"
+          "title": "A Charlie Brown Christmas",
+          "where": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts · Raleigh",
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "30th Anniversary Scholarship Gala - Pearls of Elegance 30 Years of Delta Distinction",
-          "where": "Wake County Shrine Club · Raleigh",
-          "line": "Sat · Dec 12"
+          "title": "A Little Paint, A Little Sparkle",
+          "where": "All Kinds · Raleigh",
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "6th Annual Holiday Market & Photos with Santa",
-          "where": "New Hill Community Center · New Hill",
-          "line": "Sat · Dec 12"
+          "title": "Dolly Parton Hard Candy Christmas Drag Brunch",
+          "where": "Raleigh Improv · Cary",
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "A Green Jello Kiff-Mas w/ The Poonhounds & The Locks",
-          "where": "Chapel of Bones · Raleigh",
-          "line": "Sat · Dec 12"
+          "title": "Holiday Pottery Painting with Cozy Panda",
+          "where": "Unhinged Coffee & Co. · Knightdale",
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "Cary Jaycees Christmas Parade 2026",
-          "where": "Downtown Cary Park · Cary",
-          "line": "Sat · Dec 12"
+          "title": "Holiday at the Springs",
+          "where": "Holly Springs Cultural Center · Holly Springs",
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "Christmas Parade",
-          "where": "Knightdale Station Park · Knightdale",
-          "line": "Sat · Dec 12"
+          "title": "NCAA Women's College Cup - Championship",
+          "where": "WakeMed Soccer Park · Cary",
+          "line": "Sun · Dec 13"
         },
         {
-          "title": "Grinch Candy Cane Hunt 2026",
-          "where": "Fred G. Bond Metro Park and Boathouse · Cary",
-          "line": "Sat · Dec 12"
+          "title": "Trivia Night",
+          "where": "Fortnight Brewing Company · Wake Forest",
+          "line": "Dec 13 – Dec 27"
         }
       ]
     },

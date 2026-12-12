@@ -1,39 +1,39 @@
 {
-  "temp": 40.7,
-  "desc": "Clear sky, feels like 33°.",
-  "aqi": 56,
-  "aqiLabel": "Moderate",
-  "sunrise": "07:14",
+  "temp": 35.9,
+  "desc": "Clear sky, feels like 29°.",
+  "aqi": 45,
+  "aqiLabel": "Good",
+  "sunrise": "07:15",
   "sunset": "17:01",
   "hours": [
     {
+      "h": "03h",
+      "icon": "☀︎",
+      "t": 34.0,
+      "p": 0
+    },
+    {
       "h": "06h",
       "icon": "☀︎",
-      "t": 39.7,
+      "t": 33.0,
       "p": 0
     },
     {
       "h": "09h",
       "icon": "☀︎",
-      "t": 42.8,
+      "t": 38.6,
       "p": 0
     },
     {
       "h": "12h",
       "icon": "☀︎",
-      "t": 50.0,
+      "t": 48.9,
       "p": 0
     },
     {
       "h": "15h",
-      "icon": "☀︎",
-      "t": 50.3,
-      "p": 0
-    },
-    {
-      "h": "18h",
-      "icon": "☀︎",
-      "t": 42.6,
+      "icon": "☁︎",
+      "t": 51.5,
       "p": 0
     }
   ]
