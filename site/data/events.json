@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "Holiday Parade with the Visitor Info Center",
+          "title": "Cookies & Crafts with Santa",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Candlelight: Christmas Carols on Strings",
-          "where": "Durham",
+          "title": "55th Annual Historic Oakwood Candlelight Tour",
+          "where": "Historic Oakwood Neighborhood · Raleigh",
           "line": "Today"
         },
         {
-          "title": "30th Anniversary Scholarship Gala - Pearls of Elegance 30 Years of Delta Distinction",
-          "where": "Wake County Shrine Club · Raleigh",
+          "title": "A Charlie Brown Christmas",
+          "where": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts · Raleigh",
           "line": "Today"
         },
         {
-          "title": "6th Annual Holiday Market & Photos with Santa",
-          "where": "New Hill Community Center · New Hill",
+          "title": "DeRay Davis",
+          "where": "Raleigh Improv · Cary",
           "line": "Today"
         },
         {
-          "title": "A Green Jello Kiff-Mas w/ The Poonhounds & The Locks",
-          "where": "Chapel of Bones · Raleigh",
+          "title": "Dolly Parton Hard Candy Christmas Drag Brunch",
+          "where": "Raleigh Improv · Cary",
           "line": "Today"
         },
         {
-          "title": "Cary Jaycees Christmas Parade 2026",
-          "where": "Downtown Cary Park · Cary",
+          "title": "Holiday Pottery Painting with Cozy Panda",
+          "where": "Unhinged Coffee & Co. · Knightdale",
           "line": "Today"
         },
         {
-          "title": "Christmas Parade",
-          "where": "Knightdale Station Park · Knightdale",
+          "title": "Holiday at the Springs",
+          "where": "Holly Springs Cultural Center · Holly Springs",
           "line": "Today"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
+          "title": "Tea with the Sugar Plum Fairy",
+          "where": "Fuquay-Varina Arts Center · Fuquay Varina",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Cookies & Crafts with Santa",
-          "where": "Durham",
-          "line": "Sun · Dec 13"
+          "title": "Air Ho-Ho-Hockey Tournament",
+          "where": "Boxcar Bar + Arcade · Raleigh",
+          "line": "Mon · Dec 14"
         },
         {
-          "title": "A Charlie Brown Christmas",
-          "where": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts · Raleigh",
-          "line": "Sun · Dec 13"
+          "title": "Caldera",
+          "where": "Slim's Dive Bar · Raleigh",
+          "line": "Mon · Dec 14"
         },
         {
-          "title": "A Little Paint, A Little Sparkle",
-          "where": "All Kinds · Raleigh",
-          "line": "Sun · Dec 13"
+          "title": "Drop-in Puzzling and Puzzle Swap Meet",
+          "where": "Downtown Cary Park · Cary",
+          "line": "Mon · Dec 14"
         },
         {
-          "title": "Dolly Parton Hard Candy Christmas Drag Brunch",
-          "where": "Raleigh Improv · Cary",
-          "line": "Sun · Dec 13"
+          "title": "Hand Painted Ornaments",
+          "where": "Rosecomb Beer Garden · Cary",
+          "line": "Mon · Dec 14"
         },
         {
-          "title": "Holiday Pottery Painting with Cozy Panda",
-          "where": "Unhinged Coffee & Co. · Knightdale",
-          "line": "Sun · Dec 13"
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Tue · Dec 15"
         },
         {
-          "title": "Holiday at the Springs",
-          "where": "Holly Springs Cultural Center · Holly Springs",
-          "line": "Sun · Dec 13"
+          "title": "Chunky Knit Blankets",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Dec 15 – Dec 22"
         },
         {
-          "title": "NCAA Women's College Cup - Championship",
-          "where": "WakeMed Soccer Park · Cary",
-          "line": "Sun · Dec 13"
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Dec 15 – Dec 29"
         },
         {
-          "title": "Trivia Night",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Dec 13 – Dec 27"
+          "title": "Live Irish Music",
+          "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
+          "line": "Dec 15 – Dec 29"
         }
       ]
     },
