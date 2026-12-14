@@ -5,44 +5,39 @@
       "label": "Today",
       "items": [
         {
-          "title": "Cookies & Crafts with Santa",
-          "where": "Durham",
+          "title": "Air Ho-Ho-Hockey Tournament",
+          "where": "Boxcar Bar + Arcade · Raleigh",
           "line": "Today"
         },
         {
-          "title": "55th Annual Historic Oakwood Candlelight Tour",
-          "where": "Historic Oakwood Neighborhood · Raleigh",
+          "title": "Caldera",
+          "where": "Slim's Dive Bar · Raleigh",
           "line": "Today"
         },
         {
-          "title": "A Charlie Brown Christmas",
-          "where": "A.J. Fletcher Opera Theater at Martin Marietta Center for the Performing Arts · Raleigh",
+          "title": "Drop-in Puzzling and Puzzle Swap Meet",
+          "where": "Downtown Cary Park · Cary",
           "line": "Today"
         },
         {
-          "title": "DeRay Davis",
-          "where": "Raleigh Improv · Cary",
+          "title": "Hand Painted Ornaments",
+          "where": "Rosecomb Beer Garden · Cary",
           "line": "Today"
         },
         {
-          "title": "Dolly Parton Hard Candy Christmas Drag Brunch",
-          "where": "Raleigh Improv · Cary",
-          "line": "Today"
+          "title": "Lake Myra Christmas Lights",
+          "where": "Wendell",
+          "line": "Through Dec 31"
         },
         {
-          "title": "Holiday Pottery Painting with Cozy Panda",
-          "where": "Unhinged Coffee & Co. · Knightdale",
-          "line": "Today"
+          "title": "Fantasy Lake Christmas",
+          "where": "Fantasy Lake Adventure Park · Wake Forest",
+          "line": "Through Jan 1"
         },
         {
-          "title": "Holiday at the Springs",
-          "where": "Holly Springs Cultural Center · Holly Springs",
-          "line": "Today"
-        },
-        {
-          "title": "Tea with the Sugar Plum Fairy",
-          "where": "Fuquay-Varina Arts Center · Fuquay Varina",
-          "line": "Today"
+          "title": "Piper Lights",
+          "where": "Wake Forest",
+          "line": "Through Jan 1"
         }
       ]
     },
@@ -50,24 +45,24 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Air Ho-Ho-Hockey Tournament",
-          "where": "Boxcar Bar + Arcade · Raleigh",
-          "line": "Mon · Dec 14"
+          "title": "Dinner with Santa at Ruckus — Leesville",
+          "where": "Ruckus Pizza, Pasta, & Spirits - Leesville Towne Centre · Raleigh",
+          "line": "Tue · Dec 15"
         },
         {
-          "title": "Caldera",
-          "where": "Slim's Dive Bar · Raleigh",
-          "line": "Mon · Dec 14"
+          "title": "Ladies Laugh Lounge: Holiday Edition",
+          "where": "Goodnights Comedy Club · Raleigh",
+          "line": "Tue · Dec 15"
         },
         {
-          "title": "Drop-in Puzzling and Puzzle Swap Meet",
-          "where": "Downtown Cary Park · Cary",
-          "line": "Mon · Dec 14"
+          "title": "Toddler Tuesday: Paint Party",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Tue · Dec 15"
         },
         {
-          "title": "Hand Painted Ornaments",
-          "where": "Rosecomb Beer Garden · Cary",
-          "line": "Mon · Dec 14"
+          "title": "George Michael: The Faith Tour",
+          "where": "The Cary Theater · Cary",
+          "line": "Tue · Dec 15"
         },
         {
           "title": "Run Club Farmhouse Cafe",
