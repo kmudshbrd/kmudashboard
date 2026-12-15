@@ -45,6 +45,11 @@
       "label": "This Week",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Tue · Dec 15"
+        },
+        {
           "title": "Dinner with Santa at Ruckus — Leesville",
           "where": "Ruckus Pizza, Pasta, & Spirits - Leesville Towne Centre · Raleigh",
           "line": "Tue · Dec 15"
@@ -77,11 +82,6 @@
         {
           "title": "Backyard Comedy Night",
           "where": "The Backyard Bar · Apex",
-          "line": "Dec 15 – Dec 29"
-        },
-        {
-          "title": "Live Irish Music",
-          "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
           "line": "Dec 15 – Dec 29"
         }
       ]
