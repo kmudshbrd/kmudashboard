@@ -5,44 +5,44 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
+          "title": "Supper Club Holiday Edition with Chef Saca Monk",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Dinner with Santa at Ruckus — Leesville",
-          "where": "Ruckus Pizza, Pasta, & Spirits - Leesville Towne Centre · Raleigh",
+          "title": "Away with Words",
+          "where": "KINGS · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Ladies Laugh Lounge: Holiday Edition",
-          "where": "Goodnights Comedy Club · Raleigh",
+          "title": "Christmas Plant Bingo",
+          "where": "Crooked Hammock Brewery · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Toddler Tuesday: Paint Party",
-          "where": "DCP Academy Pavilion · Cary",
+          "title": "Holiday Lights 2026",
+          "where": "Saving Grace Supply Company · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "George Michael: The Faith Tour",
-          "where": "The Cary Theater · Cary",
+          "title": "Holiday Luncheon 2026",
+          "where": "Morrisville Senior Center · Morrisville",
           "line": "Today"
         },
         {
-          "title": "Run Club Farmhouse Cafe",
-          "where": "Farmhouse Cafe · Wendell",
+          "title": "Jingle & Mingle on Salem",
+          "where": "Downtown Apex · Apex",
           "line": "Today"
         },
         {
-          "title": "Chunky Knit Blankets",
-          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Through Dec 22"
+          "title": "Karen Morgan",
+          "where": "Raleigh Improv · Cary",
+          "line": "Today"
         },
         {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
-          "line": "Through Dec 29"
+          "title": "Live at The Bark Bar: Sterling Scott",
+          "where": "DCP Bark Bar · Cary",
+          "line": "Today"
         }
       ]
     },
@@ -50,55 +50,50 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Supper Club Holiday Edition with Chef Saca Monk",
-          "where": "Durham",
-          "line": "Wed · Dec 16"
+          "title": "After Hours",
+          "where": "North Carolina Museum of Art · Raleigh",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Away with Words",
-          "where": "KINGS · Raleigh",
-          "line": "Wed · Dec 16"
+          "title": "An Evening with David Childers & Abe Partridge",
+          "where": "The Wake Forest Listening Room · Wake Forest",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Christmas Plant Bingo",
-          "where": "Crooked Hammock Brewery · Raleigh",
-          "line": "Wed · Dec 16"
+          "title": "Birdwatching for Beginners",
+          "where": "Prairie Ridge Outdoor Classroom · Raleigh",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Holiday Lights 2026",
-          "where": "Saving Grace Supply Company · Wake Forest",
-          "line": "Wed · Dec 16"
+          "title": "Candlelight: Christmas Carols on Strings",
+          "where": "The Historic Wakefield Barn · Wake Forest",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Holiday Luncheon 2026",
-          "where": "Morrisville Senior Center · Morrisville",
-          "line": "Wed · Dec 16"
+          "title": "Music Made in Heaven and Bell Durham Concert",
+          "where": "First Cary United Methodist Church · Cary",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Jingle & Mingle on Salem",
-          "where": "Downtown Apex · Apex",
-          "line": "Wed · Dec 16"
+          "title": "Neuse River Big Band Holiday",
+          "where": "Garner Performing Arts Center · Garner",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Karen Morgan",
-          "where": "Raleigh Improv · Cary",
-          "line": "Wed · Dec 16"
+          "title": "Skate the Square DJ Night: Holiday Hits",
+          "where": "Fenton Square by Paragon Theaters · Cary",
+          "line": "Thu · Dec 17"
         },
         {
-          "title": "Live at The Bark Bar: Sterling Scott",
-          "where": "DCP Bark Bar · Cary",
-          "line": "Wed · Dec 16"
+          "title": "Wine & Wit: Andy Forrester, Headliner",
+          "where": "Peak of the Vine · Apex",
+          "line": "Thu · Dec 17"
         }
       ]
     },
     {
       "label": "This Month",
       "items": [
-        {
-          "title": "The Nutcracker",
-          "where": "Durham",
-          "line": "Wed · Dec 23"
-        },
         {
           "title": "The Hip Hop Nutcracker",
           "where": "Durham",
