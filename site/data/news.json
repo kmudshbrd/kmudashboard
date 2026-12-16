@@ -6,87 +6,124 @@
       "color": "var(--dial-slate)",
       "stories": [
         {
-          "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
+          "title": "Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting",
+          "source": "The New York Times",
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zb2pHTzM4aGJCLVFFaVN0c1c0a0VXZ0pZLWlsVHNPemFUOWpIRFIxTnVjNWNOTmF6b19ISUFwQ0c1YkhEUnhrcUpjQ0w0RExETklXR1U5VUpneFg1ZzRCdHd4QVYzSjJWc1pPaEFYb2VrclV1TzZ3?oc=5"
+        },
+        {
+          "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
+          "source": "Politico",
+          "time": "3h ago",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1BUc1o5TEJMaXBDZFdENVhLdlFRRXVCdnB3TWNXdXVsZHZyYlZpT19uazREdVY2NHpMT21IYmV0dUNFZzBoYmtRT2VSdmViU1c2bnYzdTBfZGtXTEZWTVYtQml3dDJtZVlQSjBUSko1XzFlZElPcFlNQXlYdmZma3dFcTIxdkFWUl9N?oc=5"
+        },
+        {
+          "title": "Grand jury rejected Justice Dept. attempt to prosecute James Comey, judge says",
           "source": "The Washington Post",
-          "time": "1h ago",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEtoMWVRamJ3QUtPTXZ6UG1IbEtkOTRkS1owQU5qZUdqZzVFZ2dUamFvRzVzYnNtMEZLTGtoYVBNRVg1dDJpUHBQcF9vWlhIeGRYelI5a3N4amYwOUJWaVNVbEdiazhMUnZKTW5iODRDbjRhNHAwMTVEN0t2TE1EWkRMWFZPazJpNi1KMTJCbHN2RXNCZ0lqVFAzcXdFNk1MZUFOX0hpWXN6YkhXdDlBWA?oc=5"
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmxHYXplU0ZqNngzSGZFeGZrNW5SOWNTMnZuYXpvcmszYjZObWRWWXZKSDB0NzNVQ2UwZElIcnF4WURNSkRqbzFqZmJ0T0ZUSXVHQVRSdmtvbWdHaFhtSC05V3dOcnQtNnAtVVdIbnpvanNSRWR2LUlNcFVEREtRUXE1TTZDZl9HNkJacjRGX2VNclVLenBuUVV6elAtX19XZ3VKQ0lqN2VUSVA2NFA2eEpFYlZCbXRUTUt6dTYzOXRCVWtrV2FuT20xbDFGM3c?oc=5"
         },
         {
-          "title": "17-year-old accused of killing Jacky Liang in NYC subway attack pleads not guilty",
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "source": "NPR",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzgyWi1sZlQ4cVBFUEVYMnZnTEpSVlFxd0JsV01aZ01nRXJaSGpNT1N1RTBrcFZKenc0Y1hGUFJvNUU3LTBlc3FKM0xkeW9za0l0VlNZc25uRk1WYlU5X3AtQVRzNGZ5WXZUcldnc0xoUU8zb0FrN2cyd2JxX1c0bUdub0lYV2RIaXVuTkdXVzRFLW1oSXBPV0F1X04yZ1VJQi1LMnZRZw?oc=5"
+        },
+        {
+          "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
+          "source": "AP News",
+          "time": "3h ago",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5"
+        },
+        {
+          "title": "Trump says he thinks Putin wants to make a deal and Zelenskyy does not",
           "source": "CBS News",
-          "time": "1h ago",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2QweVk4NkZwbVRQV3BVbV9LOEdUZ011ME83cWRSUElhQzd4MnpzQklIdHdKSXVvMGo5SkJPYzhLQzlIME1ac1VGOHNuTzE2TnVCM0NhSzJKQzJJSUFIampPZVktQ1ljVDdlajZyeXB4VFpvS0lzamN1Q2lJaXVGT0VnR0lxVXp3WXRaTmNZT0k?oc=5"
-        },
-        {
-          "title": "Judge tosses charges against James Comey",
-          "source": "Axios",
-          "time": "5h ago",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3S2pJRUNjZVc0am80OThJOEJoLWpJRU9vZmdySEhnRG1VRDVkTGxScFNMeUN1Y01KcDRzYmY4Y09ZcmFPYVZaTjlJU1dzS2g3b2RacUoxNUl4emM4QlQ3Y2UyOTJNeEF4bm0yUmtrc0JnYTA?oc=5"
-        },
-        {
-          "title": "With just days left in power, Republican Congress limps to the finish line",
-          "source": "NBC News",
-          "time": "8h ago",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1VYcDc2Smt6dlJWa1ZIS2JtbjV4WnVhZ2hIcFkyemttZ0dwT1J1UzZqczhPMnRBT01OZS1pMFhfS1hTcldxa0NzbU82RzVpZXJoQmUxV0xBUlBkOXVEMWZhQWFVRWtEMUhQMzNpYkJxcGtkamloR09pdjV3QjVJWE1kQ3k5VmJXQWgycVhxT2ZKOEZCM1ZTWmtjUENSb29XYW5TR1FjQ2xyem5RTEh6dG91U1RxOHR4SjRkMUFB?oc=5"
-        },
-        {
-          "title": "Reports identify CBP officer who shot Olivia Kim Quinn as Christopher Woo",
-          "source": "Mission Local",
-          "time": "2h ago",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXUyTXF1Tk9WdkdLQloxdldUdVFzUFBMUkhGaUtRaGtTWXU2MHBBRkJla3Y5MW9YTkFjRjNMRi1nTVpYNVFoVTZIN2Fic1ZDMXR0TjBJNjVPMVZUb2k0YWREWG4xcTlaTzhZNUtLT0JKRDA4eEE4RVlPS01kcEZXMjdZNE4?oc=5"
-        },
-        {
-          "title": "Oklahoma police chief and all officers resign after 70-year-old woman was pepper-sprayed, repeatedly shocked with Taser during arrest",
-          "source": "NBC News",
           "time": "7h ago",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdExwN211NTFQVW9BMllNbzFLTUIzb0Y5UEMxMUJ5TkItSjdua1ktMmpkbFlldW1Fc1BPT2dzbTcxSWNPRC1SSDlEaWo2TllBZmpXNGp3SlhqcC1RVTVwRUR1WkpCUHAwWlNqUTFmd0xtMzBpQkkwcVlkWUVJT21pbTlUbVlRc053dXdnWW9ad0RNTHdKN1d4YnlqWVZhOTlfaDBYTl9GM3RVai05cHl3SE1DQzFnMlBnRHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5THpUM21sU3RMTEhZSlU4clU4d0hMRjdEWGZ2Z09QUnRUdWNUWXd0NzVtdm05cU42NS1NZ2c2U0VtVk5TVndlRzRscmVNQXlxSFFiQ1VHYnRMeUYtaEk3TzNDdDlkYmdrejJrSl9BRG1tVXM5MGstdkVn?oc=5"
         }
       ]
     },
     {
       "label": "India",
       "color": "var(--dial-blush)",
-      "stories": []
+      "stories": [
+        {
+          "title": "Bengal mine explosion LIVE updates: Seven bodies recovered, officials say; Army, Australian teams to join rescue operations",
+          "source": "The Hindu",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVmxUckZ6WU0yRUQzc2ZzUjQwWjRCS3V5V0ZfVTBtVkRrZGhReHhfUjFEb1VkQVV0cm5FM3UyR2JUejRiNTBBNy15SS1ybUMtTE5kaHF1VkpaSXhxWDV4Ty00ZjBJQkR4dkxzRGxDd25ubkRFTGtNMDRkREdmbEZvNjhsU055OEk2U0xxMFZCZHFzY1JQS04yX2RaazV3eUwzQlBKalpIbDdBVXdDYXpkeHJBV1RQN0lWeHFLYnN4U2RKel80OERnVmwycVhWQ25DWFBJQmJOSm40MEh2eFlJdGNoRkY3TGQ4cWhXMk1jQjNrSld2ckFWNl9OQUM2c3BqVmQzMXJR0gGMAkFVX3lxTE5GcFkzUWlpWGhfSl9ReGtlWUpHaDNvcWVJT19BV1ZXRjRpRHlnM3o5am1WS0ZLZFN2LVJFbi1pY3lSdFpyYjJCVWZFYUN6RVpKTVRtMVNCMXQzaE8ycTF4SmVKT2Q2MTBKa3lYUmk3Vy1BLW40ODBtTFNEdF81VEV4Zy1PX0FVR2Jmcjk3a0JXZU15NjdJbm1yNWo5M1pxYXBmdWQ4cUdHcU5lbUxYeUdxVkI3MTMydUhQTXFXVDMxZS1TWGlHNUw3Y0xsdlNjUk9zVFZSVGpTQ3BsR1NXeXJBWGZDaVRDdUNJeUdHUldFeFU2YUp0ck1CM1BJUVNKakQxRjJfYlZKTllfYmQ?oc=5"
+        },
+        {
+          "title": "US, India Sign Trade Deal But Offer Scant Details on Terms",
+          "source": "Bloomberg",
+          "time": "1d ago",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpOTFF1dERXMjBKTDdwcXN6YjBPa2oxWVpkNEdhczJJRlNkX2puZmlza2xNQW9WZzQ2MEY0U0s5ek5DZ3I0Y3NCNXR6cXJxbjBZR0tQTzBCbDZJY3lYSk1pbXIyWmFaWXB0aUoxb1VMZExNTlFfQUFEWF9wTzVHcGFHLWVOVnZBZFNIMmM0Y3BfR0dRTFhfb2NvWG1Yd3NBQ2o3cTdEUnV3UUxqbEFQT0xB?oc=5"
+        },
+        {
+          "title": "India and EU fail to conclude investment pact to coincide with trade deal",
+          "source": "Reuters",
+          "time": "13h ago",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjFlNzhUOXRQSDk0d3RWU3hITXduQ1F3d2ljOFREc1owRjVwN0pGNkNnb3ZXa3UxbWcyelBzSVhpdnlJalJ3SDBTR2Q1Xy1keE1jdGhXVXZrNUhYaE9UQXhIeEhlOWxWWTNHaW1nT1M3MTFGRDE2eHVHWjNqOTZ1ZjQwMFd0clNWbGlLRnAtNVliSEh0eVdhbnBfc19PTzh4cmlLUWtRaGh5aXBkWEswNA?oc=5"
+        },
+        {
+          "title": "Tribal protesters storm Chhattisgarh Assembly over 32% quota, forest rights; winter session adjourned sine die",
+          "source": "The New Indian Express",
+          "time": "11h ago",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORWlWNGVuSkJyVXZCVWhGeTNrSHU3cEc0cWtKNGhhS3NFdEVqZ0R1dmZPdF9jV1lxbEFKaUhuS19kY0JmRGpRQmFOM1A4UFV5djBMYzNkWEhRVUc4X3ZRQlJZdW5aZUhGUEZ6UzJEWVBrdWI3QUJKSzNjNjBmVXR0TzZxdUkyT3oyOUhOMHhtVzJWTE5heHNNenlWYXMtUzZ0bXBKT1FPZjY4X0hhSU90MHIzUG5tLVdCbGE5Ty1PQW9iZE5NeExjUjFwaEdxT0pLY2M5TkxB?oc=5"
+        },
+        {
+          "title": "Seafears safety, nuclear power & more: PM Modi’s big push for global cooperation at G20 Summit",
+          "source": "The Times of India",
+          "time": "6h ago",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeThjTC05X0o0b1VkRnRGc2VTSjJfbmFnRzlTYmdYUlZtTkNyUmZzNVgtS05DUzNFbkxsQUludlpGNjhVZHRGTTZZUllEbzlrTEgzVFNHekpxQUk4UHZiSlJHZmM3YU1yZlNUY25XMy1GMUR6QTVFdFJ4V0VQNFI1N3pZRmNWWjUwdjZfOXNQT2gyQUtzU1oxZEZVZ0JnaXJTcjdJYkFlS01qem1wV0NiZjFLWGp1My1fMWF3TU4xYkd6THV2YTFHZlVMZF9iUWNLVDMtanBSSmV5NWZzUW50TGthSVBqWDBKT1hTUW5B?oc=5"
+        },
+        {
+          "title": "'A concrete action plan': PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami",
+          "source": "The Times of India",
+          "time": "9h ago",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSlo2UU00dlh5cGxYamI5ZWtHMWJNVTlJRWpOVmJIRlBIY0V3QmNmdURXWnR5ZS1ldDU0dUViZnc5ZVZUZUVIU3g2NFlXejF1Z3ZkVHQ0Q1AwV2VFYlFoU3NXVUtRYW5KUk5qRTgzUHpYM1FwQVdZZW1DU2N3UEJ1NDZRQ25qQVlNY2d3WkRXR190ZnN1N0o4QTdFdFJqOEVXekxTdXVrbjBvem12U0pKdEJWQVB1R0NKenFOS2k0Zm5obmdydFdSdHFtb2dtY3VKMHEwbEJjM2lrWTFvSEJOR1FNbjBJeXNmeGhVS2c4ODkwSHhpV0lKOHNhajg1Tk55a2xYdHZ1Yw?oc=5"
+        }
+      ]
     },
     {
       "label": "World",
       "color": "var(--dial-sky)",
       "stories": [
         {
-          "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
-          "source": "The Guardian",
+          "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+          "source": "Reuters",
           "time": "2h ago",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXdKcEZuN3BsSXl6aXVuQnRwMUs5dmFxaDdlaXFNMEFFcXJ3VWtUNEx1ZHI2dHpDVGN1dmxtNnMyYnFzT3hzV3pMX0lvdEdORHA4b0NOQmlnaG15M1Y0V3dGdnl5d05KT2tRUk80ZTdQY0F1dXhLQlc0a3hZVEtocDR6cW1ONENmWXdqNlUybjBYcGhMT1BndVZOTGRuMDBlU2ZHakJrT3BBR3J0cFhUSTZaSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5"
         },
         {
-          "title": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
-          "source": "The Washington Post",
-          "time": "0h ago",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVZ1aUxNQzJsSXJ5Z2ZIVmxPYTlOaU1Fa0pDaWl0Q0JZVWpXeFVvYzNfOWdEYjdDZ0pGbXFuNHhFeGZEdGRZUlVRU3VIOTdoMjcyNkNxUjc3NXRSa1E5d002WEVYSEQ0eExmb0N2emN1ZjdCVTVrNmU2c2tycWd1ajJHV1ZhNUZSNVd5Q1RrZURVOEtNVVNvNEJ1LW83MnVraVo2aGJzeHAwdExaYncyX255ZWI?oc=5"
-        },
-        {
-          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
-          "source": "PBS",
+          "title": "Russia and Ukraine exchange more than 3,400 prisoners of war",
+          "source": "DW.com",
           "time": "5h ago",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUNuWXo1clVIb2NWMUMtOFZjTElST0xnSFBISmpURjRMYVJGXzFKakxJd2d1VDlzM1MyOEJTUXZlMVZyTm5wVUplRElmR2tpTC1hMUtwMkFxaE5qMXhkYUZjRG9SczBPRlZndTNVLWhOb3h0ejdnYmg5a1FQUnBBUTd6Nkc3TnY2TGJmalZJTVVGNUd2WnA1WGlBZjNLaVpT?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzlzOVdrcmcyMExzNllpLWludlpvUXh5MUo3Szlkby1ncExFNmhaQUQ3VElpMFpqYk1ZY01GbnplVEVtSWJnY3QyUEhtSkhCZ3VDNjZ1ak01YW1lODMyVHFyZW1pYVhvdlJWYnpZdDkzM24zMkVYLVdpbFdiVHRRMjRUblJobEhwV1JYNW8zaw?oc=5"
         },
         {
-          "title": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
-          "source": "Reuters",
-          "time": "1h ago",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE?oc=5"
+          "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+          "source": "Al Jazeera",
+          "time": "11h ago",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHdzZWFOV1laa2NtVXA2N2F5VmlMZGdmYk5lX2o4d3JxaERGVWZnVVpPWXpCS044N0RKXzRNTjZ2WWZRb3FjOVVON2h2TkxaLUVVcWJ0ajBGLWRaWnZUNE5jLURiem1vZ2Noa0RHT1RCUkVTaVdBZ3N2RkVCUjI3YThTUjJwLXlnaUMwNllteUVqUjRmeENXWjEyeEt2ODN0T0podTRSbTQ5NjMwRlHSAbMBQVVfeXFMTXZabkMteTBHZnMzRmE0SVlLWGcxcGJvR0xwcGFMZ1dWbjNrd2dFdkRlUGNRcjQtUXVucjlyZENVbklsYmRFU01SUE4wZk9oZjEtbmlhYjBVWVVhZGpnZzhOcWNvUGR3NlpRVnJNNk94bU9FampqbHlKMHhXZTJKSm1JN2hPcWtqbldNdEtneHFzT2x3N3hEcG1YZTR5Q1hGQmg5NVA5c0hINm5CbDZVRzV6dW8?oc=5"
         },
         {
-          "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
-          "source": "Reuters",
-          "time": "12h ago",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5"
+          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+          "source": "The Guardian",
+          "time": "13h ago",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZjFlazNnS29FUkZFZ2dIMXI5SmNOOHBubkRvd3VSTlJZRXBHem1KUEdvQkkzdnNQeTBtSDNRcXNkWkZMN1dWaEJ6WEFYdjFMYlo3eGNzV0lCMDFfTXBGRlN2VDgyMnBydFJtN3RwQVN3MFhSU0gxVE1LSUVUZDA0ZVJUb1Foc3dmalBhYmdoZThxYUtGdGJQQ2hjYlpKSUMwNkdYMk1BWUJWVkhqWlRrRg?oc=5"
         },
         {
-          "title": "Sabotage or no, the explosion in Serbia is all about Russia",
-          "source": "The Economist",
-          "time": "5h ago",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUYxalMwSHBZT1JXWm4xMU5TY0JZYWlhNXRkWl9fNVhOM0NLaHVvWURkeTZZYzktMURIMWMtMGhqWExwbVNkRUdPQ2E4T21vSHNtRnNqQ0d5Y0tZRU9Id3U4MWN1SXA2aXZoVEpGR3V4SG53QUo5Nkl5ZUxXWEpxSkZxWExPZjJPdUdpWEZkZi02WTVWSTFBXzJZUVlIbUo1LW4xbA?oc=5"
+          "title": "Far-right premier plans to deport migrants out of German state",
+          "source": "POLITICO.eu",
+          "time": "11h ago",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1U4alZ3T2dwblJkT1NqVXVzeVgtQmxCNWcyWWM0RDhjS1ZpNEU5b081Y3JiZFVUVnRlOFEyYTdRSWE4U3JrdnlSMGVad2xPblR1YzFka09idFdYTDh2TEpyNjF0NlhuRkN6RTd0OFF3eUdESlZZTVNpQ0ZCenB1RjBEVTE2SzBWUmlV?oc=5"
+        },
+        {
+          "title": "EU Parliament agrees to water down combustion engine ban",
+          "source": "POLITICO.eu",
+          "time": "14h ago",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV210YUpkbUVVMFdyWV9Qb3h0ZXJNWmFyYzU4QnlOLWpFSEVSOF95VEUzWHZ3czJLbGVzbVVJQWp5ZEVnVUhLQXhOeGl4aW5WTFgtYUhTNzdIV0RmN2plRUQ5cVVILVlFc2FmZGdkaWJWOVA2YlI5QzdhVFlxRnd3a0pCMElYM3BPSXdVNXAxSTBSQWc?oc=5"
         }
       ]
     },
@@ -95,40 +132,40 @@
       "color": "var(--dial-sage)",
       "stories": [
         {
-          "title": "Loaded gun found in backpack, student detained after tipster notifies Jordan High leaders in Durham",
+          "title": "New NC State football coach Philip Rivers buys multimillion-dollar Raleigh home ITB",
+          "source": "The Business Journals",
+          "time": "14h ago",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeUpSQWgtQ3pETjc2b2xZYkZ2cjVQdWFFR0ZrdTdMal9Xc2VZZTBmRUJCZk5uQ1JVdXlFVUhwdTFuSnBaczAtMk16YTNmU0hYUmZqeFc4WE1wY1JHYm56MHQyYTVkbllzVk5TMTQwbVlnN1FGd0ZidXp6VzB3S2Y3Q1ljcTRHVGFGOWtLUHE0Mk10SHltMzZfZU13ZjN2dVlvLVhIWFgyTEtzUQ?oc=5"
+        },
+        {
+          "title": "Unfinished business. NC lawmakers return to Raleigh for lame duck agenda.",
+          "source": "Carolina Public Press",
+          "time": "3h ago",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkUyZ1d2MjRTdGF5NGM2a2s0dXpDMElNMDc0WFI1aGJoelFOcTBHaGRFXzZkUUlCRlQ3dFJhS3J3dER5WVdhZV9USmNrU1ZTXzdyMlg1eGJUNndXZmpzVTVwMGxveGdHcl9EZXBXU2NtVExhVzdORS1TdXdsOWIyRzVoZXE3aXpVeWgyYjNMa0FpMm1qYllaMllydUxSRlE0TTVDNC1Cbnc2TEEtSEl3?oc=5"
+        },
+        {
+          "title": "Apex High School coach Robert Barbour faces child sex offense charges",
           "source": "ABC11 News",
-          "time": "11h ago",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmFDQnlySnByOEpsZHRYMkRkTi1yUk9fUmtyMzdoZlV2VmVKSGlsZjA5bG5WQkNjN1hqdUNTckZ2YktFYTFNcmltTXRkR3dTaHdKRjJmM092LTQ5eU5JV3F2VHRBUkowWjR6eXF0RUFTNXdrOFAxNXRLRjR3dmhleGd3SWNEMlVQTlkzeV9HSDBUQmF3WnpEdndNcTlrRFg4ekQ4?oc=5"
+          "time": "5h ago",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2kzZFBkXzE5dnczdUVnZzBqYVk3amZERHNQNHJubHFwVEFwdDVUVi1La0xvVXVwMDk5MTBqZEFmVUxrVmdrWWs0TWYybEtsbDlDdzJHdFE4aUV3bTRQazBXd3dvT1ZUWVBhbENOZnpkUEQ3YU9ZQXFaOFN3dmRucm44aWptVkM5OTNNNmRSR3B3MjI2bk11VW5LRzFxU2ZfQXZCadIBqgFBVV95cUxNcUpIaXdjQzdJMS16UXdUV3B3V2JwTVlHZm1HeFdNUlJFOThfQUVzQ3BUSG1jRFlsMnROM2o3OXAzeURFWmFmYlRxa3I3dVFmYTNfajVfZXhKSnFJdHB0b2ExalM0XzVkQW5Ma19HS1MyZW45NmpQY2xJRzRLMXZPdjA1RVRmek85WFRqVUNoejQ3VjEzaGg0SUFkSjJZbzk5a200RnRkVzMydw?oc=5"
         },
         {
-          "title": "Football Gives Back Through Holiday Shopping Event",
-          "source": "University of North Carolina Athletics",
-          "time": "1h ago",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQem4zNXNzVGFTd1oyekNTbUxzdmwyWjFCLThMNXk0M0pYRC1NRWJwUFpnYklGUnNGbFc5VzRuUlBwUUVGYVJ4RjRnX1NpYlZWTXNWb0tWQkFWSDZWc2JuM1QtbTVOU3pUVExXWUVLVE5lZ013SjJxbWRKaDhlc0xTazhiNnU3LWUzTjA4aUtfSHY4U0UzeGtfTFB2MA?oc=5"
-        },
-        {
-          "title": "This NC destination ranks among best places for millennials to live. Here’s why",
+          "title": "NC House adjourns without overriding vetoes on elections, courts and homeless bills",
           "source": "Raleigh News & Observer",
-          "time": "9h ago",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDbFB3R25sSkt6SDFzUGg4WEpnUUhmOWhqZUJuWURSY181cDltUUxwTEEyR1J4NjcyUUQ1UHE2emxRZzJqQndnMklTZTM4aWxFaHBwbkRoSUNreGs2TUZTTmJRRlg1b3V3NXdCYXpn?oc=5"
-        },
-        {
-          "title": "Obituary for Jesse Kalisa",
-          "source": "Haywood Funeral Home & Cremation Service",
-          "time": "6h ago",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55djVQQm85TVpXY2t4dXZPY040cTM0Y3dMUC1LVnliWno5b2lSemc5ajEtcGhVUG82SDY1UWFpTExrQXJ2aEs4cmFEUTAwUG9hRE50Y2dRR2hXU2s?oc=5"
-        },
-        {
-          "title": "NC driver charged in November deadly hit-and-run in Raleigh",
-          "source": "ABC11 News",
           "time": "4h ago",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMOU01VGVReWxxY3A1ZUNJdU9UR0h5U0V1YUVJX056VlZpaWtCRU94Q1NVaGttbjgxelpWNUhFcGVxWVE2NVNGUmk5WGJKUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWENDWEdKellQTHRXLThadDQ1T2JvcG5Nend0ZXQ2ME03c3JGeGY2WHZ3Wlg3dTdNNW5uYXJHbGFoTzRkNGgySTJ5UktZcTZpOTAxeUk5Q3JNbjVESFdnSFpVbWxnLXBUTVV4MV94U2xzYjVoWldEMGdXWk1MeDM3V9IBgAFBVV95cUxOWTF5dG5UNlV3c1RIYUEzLWRVZjRzR1lwSFhNWmVreEg2OWVZdmR2QTR1bGlKWlE5NUxVX3plTTZoaVZmN28yTUxmSmx0N1JkTzd2VElScTF5dFo1Z1NyOU5jc0xFWEYtbU53UXdQYktxYmVGdTFaWFNoWkVhS1dXeQ?oc=5"
         },
         {
-          "title": "Carolina Puts On Defensive Clinic In 68-49 Rout Of NC State",
-          "source": "University of North Carolina Athletics",
-          "time": "1d ago",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdE9icDVzTlJjN09iM2J1bGI5SzVqcmNhaEhSZ2ZkZE1hSFFtVXV4YlNjSnR4VnhaOUlwcGd6NXdiQ2hwZ2FNc1BWRm1oWkNsMXJFVGxIU0VjN1BmemhoMjZZLW40NE4wNzhJaWRmemtITngtU1JFSFFPZGRvNlhQTlBFMFhUeEtZTEh3elM4cTFyR3dwNGpIalhsX0o2ZmpCdXhUY0k2Z0RUNEF4OWV1eFNLbW54Y1QzMXk0?oc=5"
+          "title": "Where to Eat in Raleigh, North Carolina's Burgeoning Culinary Powerhouse",
+          "source": "Condé Nast Traveler",
+          "time": "6h ago",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc3VrNGV0ZElLNHhac0VuRTBxY3JwLVRnTjgzMDBYTkZaUUxHeWJCZ3d0dVJucnpEU1FTdWk1QWZDLWs3S21lX2dVWDFsLUFEYmJyWFpuQnVtSkFoUXpXRmFJeWpwdU5qWkpjODc1YzBWTXpPM3FDdFJWc2ZZS3plOTFXaDhHU1lOUXM4aWxFQ19PTVd1R1lHQnFEUmpPNUFkVjVwT2FB?oc=5"
+        },
+        {
+          "title": "The Greening of Durham",
+          "source": "Duke Today",
+          "time": "7h ago",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XazNmRjVRTmJOV05rTHRFSURQZWl1eGZvWHplZWM1SDJfcXFiYlU0XzNTR0xZN3lRanZWWnczd29ZMzV5YWpPMGxndXZOUUhseHlPRWRYYUprUQ?oc=5"
         }
       ]
     }

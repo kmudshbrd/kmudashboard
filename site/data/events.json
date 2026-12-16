@@ -5,39 +5,44 @@
       "label": "Today",
       "items": [
         {
-          "title": "Air Ho-Ho-Hockey Tournament",
-          "where": "Boxcar Bar + Arcade · Raleigh",
+          "title": "FestiBull of Lights",
+          "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Caldera",
-          "where": "Slim's Dive Bar · Raleigh",
+          "title": "Dinner with Santa at Ruckus — Leesville",
+          "where": "Ruckus Pizza, Pasta, & Spirits - Leesville Towne Centre · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Drop-in Puzzling and Puzzle Swap Meet",
-          "where": "Downtown Cary Park · Cary",
+          "title": "Ladies Laugh Lounge: Holiday Edition",
+          "where": "Goodnights Comedy Club · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Hand Painted Ornaments",
-          "where": "Rosecomb Beer Garden · Cary",
+          "title": "Toddler Tuesday: Paint Party",
+          "where": "DCP Academy Pavilion · Cary",
           "line": "Today"
         },
         {
-          "title": "Lake Myra Christmas Lights",
-          "where": "Wendell",
-          "line": "Through Dec 31"
+          "title": "George Michael: The Faith Tour",
+          "where": "The Cary Theater · Cary",
+          "line": "Today"
         },
         {
-          "title": "Fantasy Lake Christmas",
-          "where": "Fantasy Lake Adventure Park · Wake Forest",
-          "line": "Through Jan 1"
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Today"
         },
         {
-          "title": "Piper Lights",
-          "where": "Wake Forest",
-          "line": "Through Jan 1"
+          "title": "Chunky Knit Blankets",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Through Dec 22"
+        },
+        {
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Through Dec 29"
         }
       ]
     },
@@ -45,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "FestiBull of Lights",
+          "title": "Supper Club Holiday Edition with Chef Saca Monk",
           "where": "Durham",
-          "line": "Tue · Dec 15"
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "Dinner with Santa at Ruckus — Leesville",
-          "where": "Ruckus Pizza, Pasta, & Spirits - Leesville Towne Centre · Raleigh",
-          "line": "Tue · Dec 15"
+          "title": "Away with Words",
+          "where": "KINGS · Raleigh",
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "Ladies Laugh Lounge: Holiday Edition",
-          "where": "Goodnights Comedy Club · Raleigh",
-          "line": "Tue · Dec 15"
+          "title": "Christmas Plant Bingo",
+          "where": "Crooked Hammock Brewery · Raleigh",
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "Toddler Tuesday: Paint Party",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Tue · Dec 15"
+          "title": "Holiday Lights 2026",
+          "where": "Saving Grace Supply Company · Wake Forest",
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "George Michael: The Faith Tour",
-          "where": "The Cary Theater · Cary",
-          "line": "Tue · Dec 15"
+          "title": "Holiday Luncheon 2026",
+          "where": "Morrisville Senior Center · Morrisville",
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "Run Club Farmhouse Cafe",
-          "where": "Farmhouse Cafe · Wendell",
-          "line": "Tue · Dec 15"
+          "title": "Jingle & Mingle on Salem",
+          "where": "Downtown Apex · Apex",
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "Chunky Knit Blankets",
-          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Dec 15 – Dec 22"
+          "title": "Karen Morgan",
+          "where": "Raleigh Improv · Cary",
+          "line": "Wed · Dec 16"
         },
         {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
-          "line": "Dec 15 – Dec 29"
+          "title": "Live at The Bark Bar: Sterling Scott",
+          "where": "DCP Bark Bar · Cary",
+          "line": "Wed · Dec 16"
         }
       ]
     },
