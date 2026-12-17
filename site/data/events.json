@@ -5,43 +5,43 @@
       "label": "Today",
       "items": [
         {
-          "title": "Supper Club Holiday Edition with Chef Saca Monk",
-          "where": "Durham",
+          "title": "After Hours",
+          "where": "North Carolina Museum of Art · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Away with Words",
-          "where": "KINGS · Raleigh",
+          "title": "An Evening with David Childers & Abe Partridge",
+          "where": "The Wake Forest Listening Room · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Christmas Plant Bingo",
-          "where": "Crooked Hammock Brewery · Raleigh",
+          "title": "Birdwatching for Beginners",
+          "where": "Prairie Ridge Outdoor Classroom · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Holiday Lights 2026",
-          "where": "Saving Grace Supply Company · Wake Forest",
+          "title": "Candlelight: Christmas Carols on Strings",
+          "where": "The Historic Wakefield Barn · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Holiday Luncheon 2026",
-          "where": "Morrisville Senior Center · Morrisville",
+          "title": "Music Made in Heaven and Bell Durham Concert",
+          "where": "First Cary United Methodist Church · Cary",
           "line": "Today"
         },
         {
-          "title": "Jingle & Mingle on Salem",
-          "where": "Downtown Apex · Apex",
+          "title": "Neuse River Big Band Holiday",
+          "where": "Garner Performing Arts Center · Garner",
           "line": "Today"
         },
         {
-          "title": "Karen Morgan",
-          "where": "Raleigh Improv · Cary",
+          "title": "Skate the Square DJ Night: Holiday Hits",
+          "where": "Fenton Square by Paragon Theaters · Cary",
           "line": "Today"
         },
         {
-          "title": "Live at The Bark Bar: Sterling Scott",
-          "where": "DCP Bark Bar · Cary",
+          "title": "Wine & Wit: Andy Forrester, Headliner",
+          "where": "Peak of the Vine · Apex",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "After Hours",
-          "where": "North Carolina Museum of Art · Raleigh",
-          "line": "Thu · Dec 17"
+          "title": "Supper Club Cinema",
+          "where": "Durham",
+          "line": "Fri · Dec 18"
         },
         {
-          "title": "An Evening with David Childers & Abe Partridge",
+          "title": "An Aching Back Sunday Pop Punk Christmas",
+          "where": "KINGS · Raleigh",
+          "line": "Fri · Dec 18"
+        },
+        {
+          "title": "An Evening with Songs from the Road Band",
           "where": "The Wake Forest Listening Room · Wake Forest",
-          "line": "Thu · Dec 17"
+          "line": "Fri · Dec 18"
         },
         {
-          "title": "Birdwatching for Beginners",
-          "where": "Prairie Ridge Outdoor Classroom · Raleigh",
-          "line": "Thu · Dec 17"
+          "title": "Band Together's Holiday Rock Rock-Along w/ Raleighoke",
+          "where": "Lincoln Theatre · Raleigh",
+          "line": "Fri · Dec 18"
         },
         {
-          "title": "Candlelight: Christmas Carols on Strings",
-          "where": "The Historic Wakefield Barn · Wake Forest",
-          "line": "Thu · Dec 17"
+          "title": "Cary Night Market",
+          "where": "Downtown Cary Park · Cary",
+          "line": "Fri · Dec 18"
         },
         {
-          "title": "Music Made in Heaven and Bell Durham Concert",
-          "where": "First Cary United Methodist Church · Cary",
-          "line": "Thu · Dec 17"
+          "title": "Craft & Draft: Build Your Own Ramen Bowl",
+          "where": "Fortnight Brewing Company Cary · Cary",
+          "line": "Fri · Dec 18"
         },
         {
-          "title": "Neuse River Big Band Holiday",
-          "where": "Garner Performing Arts Center · Garner",
-          "line": "Thu · Dec 17"
+          "title": "Drive-In Movie at the Park",
+          "where": "Pleasant Park · Apex",
+          "line": "Fri · Dec 18"
         },
         {
-          "title": "Skate the Square DJ Night: Holiday Hits",
-          "where": "Fenton Square by Paragon Theaters · Cary",
-          "line": "Thu · Dec 17"
-        },
-        {
-          "title": "Wine & Wit: Andy Forrester, Headliner",
-          "where": "Peak of the Vine · Apex",
-          "line": "Thu · Dec 17"
+          "title": "Fun-Sized Fridays",
+          "where": "Saving Grace · Wake Forest",
+          "line": "Fri · Dec 18"
         }
       ]
     },
