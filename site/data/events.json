@@ -5,6 +5,11 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "After Hours",
           "where": "North Carolina Museum of Art · Raleigh",
           "line": "Today"
@@ -37,11 +42,6 @@
         {
           "title": "Skate the Square DJ Night: Holiday Hits",
           "where": "Fenton Square by Paragon Theaters · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Wine & Wit: Andy Forrester, Headliner",
-          "where": "Peak of the Vine · Apex",
           "line": "Today"
         }
       ]
