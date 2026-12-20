@@ -10,38 +10,38 @@
           "line": "Today"
         },
         {
-          "title": "Arynne Wexler",
-          "where": "Goodnights Comedy Club · Raleigh",
+          "title": "Author Event & Cookie Exchange",
+          "where": "Page 158 Books · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Beauty Is Me: Winter Bloom",
-          "where": "Raleigh",
+          "title": "Becoming Akh: A Winter Night of Illumination",
+          "where": "Borden Building · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Campaneria Ballet Company presents The Nutcracker",
-          "where": "Apex Friendship High School · Apex",
+          "title": "CNC Plasma Table - Orientation",
+          "where": "ShopSpace · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
+          "title": "Carolina Ballet presents: The Nutcracker at Cary Arts Center",
+          "where": "Cary Arts Center · Cary",
           "line": "Today"
         },
         {
-          "title": "Gerald Parker Jazz Orchestra Holiday Show",
-          "where": "Fuquay-Varina Arts Center · Fuquay Varina",
+          "title": "Handmade Holiday Gifts: Make & Take at Fenton’s Igloo",
+          "where": "The Igloo · Cary",
           "line": "Today"
         },
         {
-          "title": "JT Parrothead",
-          "where": "Fortnight Brewing Company · Wake Forest",
+          "title": "Research Triangle TUBACHRISTMAS 2026",
+          "where": "St. Andrew the Apostle Catholic Church · Apex",
           "line": "Today"
         },
         {
-          "title": "Kwanzaa Poetics",
-          "where": "Downtown Cary Park, Gathering House · Cary",
+          "title": "Winter Solstice DIY Candle & Witch Ball Ornament Workshop",
+          "where": "Bear Hands Cozy Creative Crafts · Apex",
           "line": "Today"
         }
       ]
@@ -50,56 +50,50 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Author Event & Cookie Exchange",
-          "where": "Page 158 Books · Wake Forest",
-          "line": "Sun · Dec 20"
+          "title": "Music Bingo Monday",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Mon · Dec 21"
         },
         {
-          "title": "Becoming Akh: A Winter Night of Illumination",
-          "where": "Borden Building · Raleigh",
-          "line": "Sun · Dec 20"
+          "title": "PineCone Beginners’ Bluegrass Jam",
+          "where": "Raleigh",
+          "line": "Mon · Dec 21"
         },
         {
-          "title": "Carolina Ballet presents: The Nutcracker at Cary Arts Center",
-          "where": "Cary Arts Center · Cary",
-          "line": "Sun · Dec 20"
+          "title": "SRIS Crafting Corner",
+          "where": "Jaycee Park and Community Center · Raleigh",
+          "line": "Mon · Dec 21"
         },
         {
-          "title": "Christmas Singalong",
-          "where": "The Rialto Theatre · Raleigh",
-          "line": "Sun · Dec 20"
+          "title": "Stretch and Refresh",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Mon · Dec 21"
         },
         {
-          "title": "Handmade Holiday Gifts: Make & Take at Fenton’s Igloo",
-          "where": "The Igloo · Cary",
-          "line": "Sun · Dec 20"
+          "title": "Tinsel Tavern: Merry Mixing",
+          "where": "Cary",
+          "line": "Mon · Dec 21"
         },
         {
-          "title": "Research Triangle TUBACHRISTMAS 2026",
-          "where": "St. Andrew the Apostle Catholic Church · Apex",
-          "line": "Sun · Dec 20"
+          "title": "Nick of Time Last Minute Market",
+          "where": "Durham",
+          "line": "Tue · Dec 22"
         },
         {
-          "title": "Winter Solstice DIY Candle & Witch Ball Ornament Workshop",
-          "where": "Bear Hands Cozy Creative Crafts · Apex",
-          "line": "Sun · Dec 20"
+          "title": "Chunky Knit Blankets",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Tue · Dec 22"
         },
         {
-          "title": "Trivia Night",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Dec 20 – Dec 27"
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Tue · Dec 22"
         }
       ]
     },
     {
       "label": "This Month",
-      "items": [
-        {
-          "title": "The Hip Hop Nutcracker",
-          "where": "Durham",
-          "line": "Sun · Dec 27"
-        }
-      ]
+      "items": []
     },
     {
       "label": "This Year",
