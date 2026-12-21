@@ -5,6 +5,11 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "Music Bingo Monday",
           "where": "Farmhouse Cafe · Wendell",
           "line": "Today"
@@ -30,19 +35,14 @@
           "line": "Today"
         },
         {
-          "title": "Trivia Night",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Through Dec 27"
-        },
-        {
-          "title": "Sunday Chill Open Mic at Fainting Goat Taproom",
-          "where": "Fainting Goat Taproom · Fuquay-Varina",
-          "line": "Through Dec 27"
-        },
-        {
           "title": "Lake Myra Christmas Lights",
           "where": "Wendell",
           "line": "Through Dec 31"
+        },
+        {
+          "title": "Fantasy Lake Christmas",
+          "where": "Fantasy Lake Adventure Park · Wake Forest",
+          "line": "Through Jan 1"
         }
       ]
     },
@@ -93,7 +93,28 @@
     },
     {
       "label": "This Month",
-      "items": []
+      "items": [
+        {
+          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+          "where": "Craft Habit · Raleigh",
+          "line": "Tue · Dec 29"
+        },
+        {
+          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+          "where": "Craft Habit · Raleigh",
+          "line": "Tue · Dec 29"
+        },
+        {
+          "title": "Celebrating Kwanzaa",
+          "where": "Cary Arts Center · Cary",
+          "line": "Wed · Dec 30"
+        },
+        {
+          "title": "Live Jazz in the Study",
+          "where": "Peck & Plume · Cary",
+          "line": "Wed · Dec 30"
+        }
+      ]
     },
     {
       "label": "This Year",
