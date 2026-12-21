@@ -5,44 +5,44 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "Music Bingo Monday",
+          "where": "Farmhouse Cafe · Wendell",
           "line": "Today"
         },
         {
-          "title": "Author Event & Cookie Exchange",
-          "where": "Page 158 Books · Wake Forest",
+          "title": "PineCone Beginners’ Bluegrass Jam",
+          "where": "Raleigh",
           "line": "Today"
         },
         {
-          "title": "Becoming Akh: A Winter Night of Illumination",
-          "where": "Borden Building · Raleigh",
+          "title": "SRIS Crafting Corner",
+          "where": "Jaycee Park and Community Center · Raleigh",
           "line": "Today"
         },
         {
-          "title": "CNC Plasma Table - Orientation",
-          "where": "ShopSpace · Raleigh",
+          "title": "Stretch and Refresh",
+          "where": "DCP Academy Pavilion · Cary",
           "line": "Today"
         },
         {
-          "title": "Carolina Ballet presents: The Nutcracker at Cary Arts Center",
-          "where": "Cary Arts Center · Cary",
+          "title": "Tinsel Tavern: Merry Mixing",
+          "where": "Cary",
           "line": "Today"
         },
         {
-          "title": "Handmade Holiday Gifts: Make & Take at Fenton’s Igloo",
-          "where": "The Igloo · Cary",
-          "line": "Today"
+          "title": "Trivia Night",
+          "where": "Fortnight Brewing Company · Wake Forest",
+          "line": "Through Dec 27"
         },
         {
-          "title": "Research Triangle TUBACHRISTMAS 2026",
-          "where": "St. Andrew the Apostle Catholic Church · Apex",
-          "line": "Today"
+          "title": "Sunday Chill Open Mic at Fainting Goat Taproom",
+          "where": "Fainting Goat Taproom · Fuquay-Varina",
+          "line": "Through Dec 27"
         },
         {
-          "title": "Winter Solstice DIY Candle & Witch Ball Ornament Workshop",
-          "where": "Bear Hands Cozy Creative Crafts · Apex",
-          "line": "Today"
+          "title": "Lake Myra Christmas Lights",
+          "where": "Wendell",
+          "line": "Through Dec 31"
         }
       ]
     },
@@ -50,33 +50,13 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Music Bingo Monday",
-          "where": "Farmhouse Cafe · Wendell",
-          "line": "Mon · Dec 21"
-        },
-        {
-          "title": "PineCone Beginners’ Bluegrass Jam",
-          "where": "Raleigh",
-          "line": "Mon · Dec 21"
-        },
-        {
-          "title": "SRIS Crafting Corner",
-          "where": "Jaycee Park and Community Center · Raleigh",
-          "line": "Mon · Dec 21"
-        },
-        {
-          "title": "Stretch and Refresh",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Mon · Dec 21"
-        },
-        {
-          "title": "Tinsel Tavern: Merry Mixing",
-          "where": "Cary",
-          "line": "Mon · Dec 21"
-        },
-        {
           "title": "Nick of Time Last Minute Market",
           "where": "Durham",
+          "line": "Tue · Dec 22"
+        },
+        {
+          "title": "Christmas Party at The Davie",
+          "where": "The Davie · Raleigh",
           "line": "Tue · Dec 22"
         },
         {
@@ -85,9 +65,29 @@
           "line": "Tue · Dec 22"
         },
         {
+          "title": "Intro To Leatherwork: Card Holder",
+          "where": "Craft Habit · Raleigh",
+          "line": "Tue · Dec 22"
+        },
+        {
+          "title": "Motown & Soul Christmas",
+          "where": "Cary Arts Center · Cary",
+          "line": "Tue · Dec 22"
+        },
+        {
           "title": "Run Club Farmhouse Cafe",
           "where": "Farmhouse Cafe · Wendell",
           "line": "Tue · Dec 22"
+        },
+        {
+          "title": "Art Cart at Downtown Cary Park",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Dec 22 – Dec 29"
+        },
+        {
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Dec 22 – Dec 29"
         }
       ]
     },
