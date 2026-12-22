@@ -4,47 +4,84 @@
     {
       "label": "USA",
       "color": "var(--dial-slate)",
-      "stories": []
+      "stories": [
+        {
+          "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+          "source": "AP News",
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5"
+        },
+        {
+          "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
+          "source": "CBS News",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnhuWTBsdWNIZDc3OGIyaHNLVDZpcjZzSkx2aEdfbGRSS19ibjYwMGNLYlRSNmxsUUUwMnAzR0hCQlh4T1k2NjJWNHdxVFlCNXNuWmpEOEx1VnlSRGlmanpRdThlZjBTS3hnbUo3clJDbmw1ZUNJR19qaHNvZWlWZA?oc=5"
+        },
+        {
+          "title": "Trump bets old laws can contain new AI threats",
+          "source": "Axios",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFdQZVEwdXZzb3g5ZzZ2TEVvWkQzUTEwaEpXNkZ0Z3Q3SDJaamxxNnFVeEQ0WEQ0TzJqSWVnZVVFSTQ3Y2l6cHJkVjNaaEtkbVRBa0RuNThNdEpjYkN6dG13ZnYza2ZWXzlpNUpQNmJ5Y0R5ckJ0ZmJZM3pOOHIxSg?oc=5"
+        },
+        {
+          "title": "A Beloved College Is Closing. It Won’t Be the Last.",
+          "source": "The New York Times",
+          "time": "8h ago",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzJHOElXMlhnSWpocWpqSzRRYUpZT2xVRmFYVGxpMWpjTm9QMGRnNThEbVRFOVBNdW9rLVh2bnQyeVFfdWxreFZrTUJGaTctZ21hNEFYREhRdFdZR1VnamkxNDF0amVrcGpiNWFPRnc1NGNKV292QmczVk9BMW9fWWxra0NWajR4TS1MVmZKTFJvaEMyd2pTbXpNazExWXZYalFlQmRtcXR3bGpXMUE?oc=5"
+        },
+        {
+          "title": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
+          "source": "The Hill",
+          "time": "8h ago",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFYtVTdmeTU0VV93OVlDZHpRQmtNd0Y0UzlCbWVNTEFPN3hCZ0dpdk44VUluVVZvNEwyVC1KNTFzU0ZlS2tZWjdpOXB2Q2JZVDBOZk45enhaM3pLd0NvMTZzR2NrT2pxcUlzeldDU0paQ1RsS1NIb2MtQVU0Rm1OdFhHdldWZ9IBiwFBVV95cUxNNUtIYkl1RnlBMnlMUVFZcXpmSDkyYkhyZ3hoWExmMmJ3c1VuQzVJbDNGUTZEcm94cEY1bmd4eGlacFQ0SnFjNFdnNDV3ZGtaYmNWb0FrTkhDYkUyc29hX3gyVkZDaGxDR1NTYVplYkxMWFVlVXhWQmxWbGdlUGpZUzN0WFlCajlHazJJ?oc=5"
+        },
+        {
+          "title": "Israel’s Eisenkot to meet with Trump, and how healthcare for service members fell into chaos: Morning Rundown",
+          "source": "NBC News",
+          "time": "6h ago",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGhCWGRLUnk5N3lVOFoycWhPNU5VQkZQTlVzejRUb0tnNzhtOGNFaXBnRnVqcjE4QmZfWUpETkNqMG5kV3dGX21lLUpHbWJ4Rkl0QlM5Y2Rzd3Brc0JlcVp3MWZ6bTNGQWcwYlctUmZEcjJOZTBSbVZ2d1BiZEY0MVlTMTRVM3F1dGZvdjFINGJ2ZnlQa3JYTUcyNUtFdw?oc=5"
+        }
+      ]
     },
     {
       "label": "India",
       "color": "var(--dial-blush)",
       "stories": [
         {
-          "title": "Parliament Winter Session LIVE: 83 teams, including foreigners, working on Asansol mining workers rescue operation, says Minister",
+          "title": "Chinakuri mine blast: Former Navy divers join rescue operation on 10th day; 20 still feared trapped",
           "source": "The Hindu",
-          "time": "0h ago",
+          "time": "16h ago",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclFGbXFoSkU2eHAwYTFYY1RaQ0Rqejkzel8zbkxrbVJYZGFVM1ZBTHZaUTd6Nk9QNk5xVVNFOWlDdkU0R1pBRElGSVRRVXBickZPLXFIdWlsZlFGX3BUbWNiQmtpTjEtSFBpcHFBRTVKdlZhUDBjc1RkSlN4ekpSakdXOHl0Rk9nanlnN1loa2FrRm94d0p4RGZoZGp5QkN6YW44MnVwcEhSRjFoMWVhOUNkenBhNm5ud2VzU2NqbXM4RjI1MmpEaGFB0gHQAUFVX3lxTE1OeTN1eVhBZUZ2TVNIVk5HS0I3REs0QTJ2Q0NmdnpMRW81NTNOSTRWZjdHWTcyQjc1d3plVkd5di1SWV90NFpBV3J4UFNfZlQ0dmtLNkFPc1kwV2ZqcjV0QWw5TnhpYzdHMmJNRF9XUExlOFNzLTVWMHpSRzlKRmpHTHRwMm5VQmhmcUU5NUhkT2RySDdGeElPem5LXzNqemx5WkVMeWF5RUVuV1dHeEszM2hWaWNSeVFsal9RXzlNT2xfeEcyemRYeG1ka09Ua1c?oc=5"
+        },
+        {
+          "title": "No decision yet to build Siang dam, inter-ministerial team tells Arunachal Pradesh locals",
+          "source": "The Hindu",
+          "time": "4h ago",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa0YzTlFPT3hEY19CWExUSmtPTTF6VV83bTFvcFN6VGZ5ZmRqZU4yNUp0b3Nzb3kwdHB6Sm1yOUx1QjJuWVZfV3AzYVVyN2FPQlM5UVpsME90NXJ3VnhzaDNwdzFCbG5sYXFHWjN5aThjUHBkaFJzTjNwM0Q3N21KSU5HVEF2X2otai0zc29QNE4yWkxTbDlLRWVSa2JWM29iX3lhdUYwUk5yNS1BYlZoUUFtb3oxa1F1d1B3OWVTb3hwam9GZWxqRWpaVnl2cFdzRzY4ZEszS1dFdV80S0xmbQ?oc=5"
+        },
+        {
+          "title": "Parliament Winter Session LIVE: Lok Sabha passes the Appropriation Bill before it adjourns for the day",
+          "source": "The Hindu",
+          "time": "2h ago",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0g2R1VZVURUeUFvUmhsUWd4Q1NJaXN5MzlLYVI0TWlxNjZOamM2anRxOWJBT3c4TVJDQ0k1NE5JLTEtNEhmUHUyS2pmMF95akJIQjdKcU9ibXB0ZHg2ZTRvMUpOSmJVYTk1a0E5RFcwWnd4UHh4Ry0tLTIyUG41bldDU3RtdjYxWU5vTjExZjFWYzZWOWpJNzBYdU1oRUVZYUZfOE9JVlRvcFdkNzBoSzZpLTg?oc=5"
         },
         {
-          "title": "'His tears would not stop': PM Modi recalls UP CM Yogi Adityanath’s emotional speech in Parliament",
-          "source": "The Times of India",
-          "time": "2h ago",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc2ViU2d6R09oUjRGNGtHSWctRmFCcEFxQWQ2THpudS04dEpLY3VIQ2VPeFdjTDV0NlcxUEJJRk5tMGktZHdKUm9RYjRLMkQ0ZHlPNGJDMUYxTGxPLXRfV0NHVWZnS2NUUUJJMmVqY0Vkbm1ZNXUwX0JIT091MU5DSmJ5aU5wWnlaV2dXVVZrOVVnT2xuMEMzZjAzVVhFLXBnOXdMY0NzZkszSFRBRXRmV1N2REM2bm1XS2xjU255SlM5RkgyVkhfd3otVnNjVHBBelJHQ3RDcHJjNHpFZ1hJQm9EMTk0aWk3N0xvTm80bEY2YmZX?oc=5"
+          "title": "India engaged with partners on its own terms, Jaishankar tells Lok Sabha",
+          "source": "Onmanorama",
+          "time": "13h ago",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY2Fuemp0a3pVUjdfck9CcTBBZVlsMzE3VFA3MFhnS0hENVQ0d04xOHV0TkVFUVVTZE1zQmxRNEdLdnlZZXkwRno1WUMyN1ZCSkd6elpRcTkxNmx1d2R0M1dKOHJPUFlDN21vcHptZ0Ywb3NtMzBOMVk2dkstM0Y2OUxOVnFkRVZYeUpkYkgxVUs1VGM5Q1g5eThWSzRrRFVkdHc?oc=5"
         },
         {
-          "title": "India bans foreigners and OCI holders from participating in anti-government protests",
-          "source": "BBC",
-          "time": "3h ago",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFczFVQ3VsTk92V0s3TVBRS2t4dUstQ1dxd2hST0MxTC1TMnB0NlZjNVJYRmRpMHJwZ2h2dW9TMmFrMExJeVIxam1BYUFFQnpzVVV6dVN6LVhUTEk?oc=5"
+          "title": "SP-Congress seat-sharing talks: Priyanka Gandhi submits list of 90 seats",
+          "source": "The New Indian Express",
+          "time": "7h ago",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0VHTFF2R1FPUE1wQmtDb0FOckFpbk8zREhvaTNSSTI2cXgtNFlzMzZjLVlaRXBqMXlyN1pteEotNHFURXE1ZHZEejBPMWtUVVhFS0NFSzVSVUJCeDlxY1hfc2VyTU1senZFNFpCUzF5d1E1V0lGaklId2tqMk9YcnJnNmJOR1FwWlFFLWRRODcwd0hpN05GYi1nakk3cVkxaklIWFI3eGlQVUV0QW9UMTdkN0xRNjVRXzZsUXBjbTRRV2ZEYV9XdFlfTENHZkJnX2hz0gHgAUFVX3lxTE9YbWJMaHF1Vl9FcWFnUnNiNy1MWHZxUzVxUHdKQVBEcVM4bkpTVDJzQ04xLWdxUnpKV0sxNHNCWEM4RTlVZVd2eU03NjFzazU1ZkJDWnN5TzZnVWRGcE9hbnN6TGlRTGFUaGxENHFLdWpBb0Y0bkE3XzY0d21VREZYcmREU29Vdk5vLTFCWEpXMV9HcmhIeDY1MkJBU1MwUS15N0xWOEotdERtcmJUX2t5MnVheGRSajFDaFFWM3RrSG90enM1VHVRYXlQSEtxQUFJRVEyNHh4bVB5aE9YbU5a?oc=5"
         },
         {
-          "title": "Priyanka Gandhi, Akhilesh Yadav join seat-sharing meeting; SP chief says 'everything is closed in the file'",
-          "source": "ANI News",
+          "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
+          "source": "NDTV",
           "time": "5h ago",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSmZFQTZpVF9tMGdlVmZTSE1maElINk16bEhKdFJZS0djZ3ZuYmxXek4zQXNnR3IwdVoyX1BiTlpvQndOMld1Wk5xSFBqeVo1Ym9JZkxBU1ZzNDhOTDRiNjNfUmotbmdIMzN0UXlMVWNORTRZcTViMEE2UFNoOWpDeUhGVXNENHRaRDJaeWxWeVloaXhvOVNUdTNaRC1FbVNKQUM4OUxQOFNfbGIxV2hzUXJCLVljendzZXhFWVBDeXZqNE9idXotWGVZQ0Qtdm1kTEZtUm9jTEJHTEtmOE5WSWg1NEhTYVh3MzNVOTlOallaaUQzcV9TVDM2UHI?oc=5"
-        },
-        {
-          "title": "‘World treats India differently’: EAM Jaishankar on PM Modi's 4-nation tour, trade deals | India News",
-          "source": "Hindustan Times",
-          "time": "1d ago",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbDRzSVhEOV9OTDdWcHBmNEE0Qk1hYXZyc1pkN2pfd2p3WTZSdTM4dnEwV0VjSEZBamhqMXRYeE1UVlhZVkxZeUNVdG5qODJZYV9zSmpXaXdMM2dadG5WcmY0RXU5RTM5c18tSFJja0JrZU1KbkdpN3BhRE1Mb2QyZWdtb0tqMjFNZ0ZLQ3dHV3pWUVBsLWpqb2hQQlQ0bENUZUtLOFFtZTNRWnhxVF9Pb0tlT3FfOGlnd1pRdmc5NTVFaWtlSUJIT0lidEIxbGg0WDVFc1JOcWFERGJFcml3?oc=5"
-        },
-        {
-          "title": "Stop externalising your failures: India fires back at Pak over Reko Diq attack",
-          "source": "India Today",
-          "time": "17h ago",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPekV2WWZDbmF6T0sxaG1yemVZZWhhXy1sRmhpcEJWUTNIU3F3NnNMcmQ4cnR2eVpyeEFPQWtPaHJlS05FQ2JZRWM3a2YtYzk4RklCaVRFc1VCTkY2MVBFeFhMRWhDR0J5UjhiUnJSUnM3bnBnUVhYY2FxSTlBREg2dHhCY1dIX19XYkd4aHdqcmtLQXp0TzExcFVwcU1lSG9oUENGdlhjc0hBYm9XdW5VTHFvZWx0WHoxdXBUZnltMzJJTEZvXzlISmQtRXItOW41Yktjb2x1RGtvV0xERncwMVBqVHhMN09PNjRaR0NZVFrSAfYBQVVfeXFMT0xtWHNheUdNZXE0blNaekJiSVhpVGVrYlFjc3drTkNOUFJiOUVNMk95aGFocHREMmdnZ0ljZGxEbGprWF9ER3dhSEdybDcwY2dXcHpEMHhra1JyZGVoZTk1RUFSSGYxNVRYLWttS1ZlTjV4TnNxZzhrbm1JUTVac2RETnZiMGZZeDRwd2FyemdZOGtNNmRHcVhiUHdGRWpwZVZmbnV5ckdReFRBOUZrNlpZQnplSDVZQU9aMldJY0VwMmE3eWZhMXpLc0l4QUVVbE55cnNhZmMzSXhESjhUdWJzLTB0QVJ0Wi0zX0NjV0pJaWZBaGtB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEkteF95cW04d1hTMkg0RGg0Y2p0bXNOaUU2Z2k3a0R3ZGh0aGt1akhueGZDbTBBZkNXR01qNmc3eXZleDBLTTg5TEQzbmlyZ0tlS0VtYXQ5VDNvdnlnc1U3dDZUYVhwUGItdDdVLU9pX24td1R1RWtlOVZNUXd6aUxBWXZRbmliY2RxQVVaUTkxRWdkdzJud3lXb3p1dWo0d25oYk51SWg0MjR3TGc?oc=5"
         }
       ]
     },
@@ -53,40 +90,40 @@
       "color": "var(--dial-sky)",
       "stories": [
         {
-          "title": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’",
-          "source": "The Guardian",
-          "time": "8h ago",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlZkRHNNYk1DeHJlUFFzeERwbE5sRlBfU0dMRlZhQ3Izb2U0Z1ZMQ0ptWWxEQnNSTU5oTXZmY3J3TlotWkdIRmN0Sks5NkVrMFhENG1jOFoxTDJndmt2WVl3MGt5M1VnYlFUTEY4Mi1Cc1hEbkVaVmRZY29VaGg2cWRrUG9uVXE5VWllMG95bkZET1ZzWU5pZVdyZU8?oc=5"
-        },
-        {
-          "title": "Nigeria shuts some Niger border crossings over refugee influx",
+          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
           "source": "Reuters",
-          "time": "4h ago",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5"
-        },
-        {
-          "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-          "source": "AP News",
-          "time": "4h ago",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
-        },
-        {
-          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-          "source": "The Guardian",
-          "time": "8h ago",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFBBQkRQLXZqYUhCcW9NbW1jMVpDcDhUUUZwZDVSV3I3S3BOZkxpemxzR0g3R2psQnpHdU9pZmNIMS0wOG1WdUxTODF4ZHNlM1lvYXpBUkVrZzVGRXk5Y25QbE9MYVY3eEZxNDhKZ1JuUFpjVEcwbWhaNEljQVd1UFFjMndMVlduNXJQaU1hUjFvZktRVXJEUUU5dUw4NTVTU3JQQy1rd0ZqRVk2ckVDcWtqMXQ0MzJqWWlWNWN5ZEtVZHNGQXNHZg?oc=5"
-        },
-        {
-          "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
-          "source": "NBC News",
           "time": "2h ago",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5"
         },
         {
-          "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-          "source": "UN News",
-          "time": "14h ago",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMEUtS1oxNU9CNDM0YVczN2g3V00zNFdWYm9kTUQ5bmRZM1l0YzBkZmk5d3BxZVg3VnFlVTVZT3Zlc2pfVEtoMUcwZ05mNFRmQXVFZGVqNA?oc=5"
+          "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+          "source": "The New York Times",
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjZkS2lyRkw1NmVzUHU1R29LVFJSMW80VXB4Z2o5c1ZWLVh4RkN4TmhISXFvNTZlX0FKQVN6T2RSSG8xSWM3MExudmZGNGxneGxIR0ZmTDl5TWRUUTZLVFZubUIySEZoMmFqTGNrSmd3eUNkcmxHSERYUlg0QTB6WkFvaGZ4dW9sMU51Yg?oc=5"
+        },
+        {
+          "title": "As famine looms, the people of the world's youngest nation are losing hope",
+          "source": "NPR",
+          "time": "4h ago",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zN0VlM3piNWdnUXdKdDlOSU9GU2RLaDl3MTBZTG9mZGhIUmVCSEFwaldYeXlJd2oyRTM1LU4xVGJUZzBMcjZNNDVhcVRVSUFvZE5KVGdZdzI4blpKd0FoSUgtdDhJbDJhZXR2aFlNRVlxN21ZdTJ0a2k5RWE?oc=5"
+        },
+        {
+          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "source": "The Guardian",
+          "time": "3h ago",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5"
+        },
+        {
+          "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+          "source": "POLITICO.eu",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNnLWkySElJdFpVZmpzcGRueVAyWi1EZm03bndsSG5FeldYVHVzZk1icklzQVVxNk11bEw5elhaRlNqZm5NVHFJOTJfWFV5VUd1U19nOU9CaWVNQzVaSWJyTGN2Ri0talFJTE1hS29lMnl2X3I5WTk1bzUyTDBxOU53SEJ6V2Q5UU9ZQUNmM1ZKWmFZdlE?oc=5"
+        },
+        {
+          "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+          "source": "AP News",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5"
         }
       ]
     },
@@ -97,38 +134,38 @@
         {
           "title": "Lark Circle, Raleigh NC body found | Man found dead in Raleigh after reported weekend party, gunfire",
           "source": "ABC11 News",
-          "time": "12h ago",
+          "time": "20h ago",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnJXNXJkYnFFeVM1OXhrZU1vUG5tM3llNzZLbERpeTZBZURiX0pQNWdCT1VzSTd0UkFHTVVLTGRBaXBoYm9SUUxtdWw1ejZuWTF6Vi1uVHVKcWRORy1BUWJmRHdsekNMR244LXRMRHRtVDIwZldhTnJlQi1pNUxwSXM1eGFzaG56NWt2TnZpSkRBZ21XY0xZTjIxZXbSAaIBQVVfeXFMTnlReFRVUElWQnZ6b1RBalI4b2JpVFpnYW9fOVhWRTM3Y0xqMVJPek5kX3J4YnVWOGRlQWtwZ19XcDZ3UTVxZFNNVnlXLUw3eGhqYzdfUmZLUlFLTUs1RXNnQnh0VXJvNlFKaGVpams4YWVXZWhqa2FGa1VQZV8tRmtOaVlNT1VJb01HalFIcGFwMnZaWmlfZmNkR25qdjFIXzFR?oc=5"
         },
         {
           "title": "Harpring Earns ACC Freshman-Of-The-Week Award For Fourth Time",
           "source": "University of North Carolina Athletics",
-          "time": "4h ago",
+          "time": "12h ago",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjE2Q3loeEVsenRRdnd0WFpyLUNySFBYeXNHQjd2MVpoUGV5Zk40Qm5NSFU1dmlKOG5hT3VCS2FZRlZGcFdyRnRZWGFJZ1BOeXAyNlNqc01Iby1CMXUtS0llbVp2WnlmV3R2ZFpLM2NJRzBtOUUyOTItWlJrdmd1d201dHlUWUFmcVdTSjlpRjhWMzNGMUxMcWNORFl6RzJ1TXE1SmhlVk5uOFNBN3F2RWxuazZvX1AzTGJj?oc=5"
         },
         {
-          "title": "Photo Gallery: North Carolina vs The Citadel- College basketball",
+          "title": "30+ restaurants open on Christmas Eve in Raleigh, Durham & Chapel Hill areas",
           "source": "Raleigh News & Observer",
           "time": "6h ago",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uX1RrQjU2djFLOFZ1QktSZ1Q3MmpmN2xZM3I2RzBLLTlEZ055SngzV040YXlZNk1HWXRwU1VtcWxWS2lzUWE4cmNSVjhPMkFfQUpMTDBEa09CUFFjTmRGS3M1WU41Z3Qz?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vVTdfRnUtbWJRR0VNbWNLRl9udGQzTDNtM0dmNVBWajZJX2p0dUEyQ2dtNk1ha1pISlJHNW0wa2RPNkF0YnAzaGNRUlg3RUp5R1pMQkRiMFVUVHZveU9GNUxDd2JmbXU4OFg3SWM2WGd6azlibk9F?oc=5"
         },
         {
-          "title": "E. Chapel Hill vs Fuquay-Varina - Girls Varsity Basketball 12/22/2026 | Watch Live & On Demand",
-          "source": "NFHS Network",
-          "time": "5h ago",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUk1TNnI3aXEzTzVyUDItRExSdjBUb1dWdEVIbFMxODdyUndNTHg1NldGTkhMYXNLOGdkQjM3ZWpaTHAyR1dreUtJN0ZJdlp6aXBSQjZWVlVCR2tiYkQzX2xNYVRWZFRKRGpTWC1iR1NiaFZlYmlIZXFHZC1sY3RRcDZPR2hSREQxazVoRDRvVnNFeTdJS1E0?oc=5"
+          "title": "Blueprint Brokers Sale of 100-Unit Independent Living Property in Durham, North Carolina",
+          "source": "Seniors Housing Business",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmtSTWREV1ltTjMwZXNkQ2tOVjA1UjhiWktBZjh6aUJsR1pvaUFNcUxJZWxzXzA4Tjh2ZUMtcTVMQXFNSDZ6VGtWaFkxVVJNNmxoQ3YyZUE0dGpYXzBZMmtCekJ0OVdkOFlGcEhvbVFIQ0lpZGg0aU5ZQ2czc0tHV2I0U0ZOS2xZVWF5dnh1akZHdTJMa1Y2dVNfQlpNdUFvTURYZzB0c0tYYmRMVFJpNWNGYVlweHhrbXFTc094UFRYdw?oc=5"
         },
         {
           "title": "Obituary for Karen Regina (Reid) Boone",
           "source": "Lea Funeral Home",
-          "time": "20h ago",
+          "time": "1d ago",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PcnZNZGJqNWFZMDJFTG1XdklkS3lmaXI4ZEtuWjNuRGdsWjhHMHNpc0QwdHhnbmhlVEdiYmNQb05tWHF3V1JSVVVlOVVXUDBDVXZrbEMyUDRRcm9hNlc5dQ?oc=5"
         },
         {
-          "title": "Obituary for Brian R. Graham",
-          "source": "Haywood Funeral Home & Cremation Service",
-          "time": "1d ago",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96Q0JGdWVDNUlJZFk2ekc3YUFqZm1VMjE1Mm9mQlpzRzhDRGdCOVlKckhhckFOcktRbDJQMVdzeVhmN184Y1NOektuRFFqdTRHVlRwdHFtbENBRjhY?oc=5"
+          "title": "Dr. Agop Venelin Karamanian Obituary (2026) - Durham, NC - Clements Funeral & Cremation Services, Inc - Durham",
+          "source": "Legacy | Obituary",
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXB2cmhrX3pKMlY2bGtiTHlicGpINFZ4Y1VnYUc2aWJDbk5mSGR2QWt2azlWRFlkWXZWWnN6bmJCME03WHV6VGZNVlVjZ3V4ZkpiUVlUUkQ4ZkRuYVBOd3FaQjcwejdfTlJzX1JqVDZoR29sbVdiTmpLZ1Y2cmVNdW53LS0?oc=5"
         }
       ]
     }

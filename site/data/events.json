@@ -10,6 +10,11 @@
           "line": "Today"
         },
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "Christmas Party at The Davie",
           "where": "The Davie · Raleigh",
           "line": "Today"
@@ -38,11 +43,6 @@
           "title": "15th Annual Gifting Tree Project",
           "where": "Cary",
           "line": "Through Dec 27"
-        },
-        {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
-          "line": "Through Dec 29"
         }
       ]
     },
