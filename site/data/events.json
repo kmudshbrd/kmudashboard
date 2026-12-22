@@ -5,44 +5,44 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
+          "title": "Nick of Time Last Minute Market",
           "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Music Bingo Monday",
+          "title": "Christmas Party at The Davie",
+          "where": "The Davie · Raleigh",
+          "line": "Today"
+        },
+        {
+          "title": "Chunky Knit Blankets",
+          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
+          "line": "Today"
+        },
+        {
+          "title": "Intro To Leatherwork: Card Holder",
+          "where": "Craft Habit · Raleigh",
+          "line": "Today"
+        },
+        {
+          "title": "Motown & Soul Christmas",
+          "where": "Cary Arts Center · Cary",
+          "line": "Today"
+        },
+        {
+          "title": "Run Club Farmhouse Cafe",
           "where": "Farmhouse Cafe · Wendell",
           "line": "Today"
         },
         {
-          "title": "PineCone Beginners’ Bluegrass Jam",
-          "where": "Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "SRIS Crafting Corner",
-          "where": "Jaycee Park and Community Center · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "Stretch and Refresh",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Tinsel Tavern: Merry Mixing",
+          "title": "15th Annual Gifting Tree Project",
           "where": "Cary",
-          "line": "Today"
+          "line": "Through Dec 27"
         },
         {
-          "title": "Lake Myra Christmas Lights",
-          "where": "Wendell",
-          "line": "Through Dec 31"
-        },
-        {
-          "title": "Fantasy Lake Christmas",
-          "where": "Fantasy Lake Adventure Park · Wake Forest",
-          "line": "Through Jan 1"
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Through Dec 29"
         }
       ]
     },
@@ -50,60 +50,50 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Nick of Time Last Minute Market",
+          "title": "The Nutcracker",
           "where": "Durham",
-          "line": "Tue · Dec 22"
+          "line": "Wed · Dec 23"
         },
         {
-          "title": "Christmas Party at The Davie",
-          "where": "The Davie · Raleigh",
-          "line": "Tue · Dec 22"
+          "title": "Christmas Karaoke at The Brass Tap Raleigh",
+          "where": "The Brass Tap Raleigh · Raleigh",
+          "line": "Wed · Dec 23"
         },
         {
-          "title": "Chunky Knit Blankets",
-          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Tue · Dec 22"
+          "title": "Christmas with The Embers featuring Craig Woolard",
+          "where": "The Rialto Theatre · Raleigh",
+          "line": "Wed · Dec 23"
         },
         {
-          "title": "Intro To Leatherwork: Card Holder",
-          "where": "Craft Habit · Raleigh",
-          "line": "Tue · Dec 22"
+          "title": "Fired Up Trivia",
+          "where": "Sports & Social · Cary",
+          "line": "Wed · Dec 23"
         },
         {
-          "title": "Motown & Soul Christmas",
-          "where": "Cary Arts Center · Cary",
-          "line": "Tue · Dec 22"
+          "title": "The Gnome Knows Trivia - Norse Brewing Longhouse Zebulon",
+          "where": "Norse Brewing Longhouse Zebulon · Zebulon",
+          "line": "Wed · Dec 23"
         },
         {
-          "title": "Run Club Farmhouse Cafe",
-          "where": "Farmhouse Cafe · Wendell",
-          "line": "Tue · Dec 22"
+          "title": "Music Bingo",
+          "where": "Fortnight Brewing Company · Wake Forest",
+          "line": "Dec 23 – Dec 30"
         },
         {
-          "title": "Art Cart at Downtown Cary Park",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Dec 22 – Dec 29"
+          "title": "Fainting Goat Run Club",
+          "where": "Fainting Goat Taproom · Fuquay-Varina",
+          "line": "Dec 23 – Dec 30"
         },
         {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
-          "line": "Dec 22 – Dec 29"
+          "title": "Live Irish Music",
+          "where": "Doherty's Irish Pub & Restaurant - Cary · Cary",
+          "line": "Dec 23 – Dec 30"
         }
       ]
     },
     {
       "label": "This Month",
       "items": [
-        {
-          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
-          "where": "Craft Habit · Raleigh",
-          "line": "Tue · Dec 29"
-        },
-        {
-          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
-          "where": "Craft Habit · Raleigh",
-          "line": "Tue · Dec 29"
-        },
         {
           "title": "Celebrating Kwanzaa",
           "where": "Cary Arts Center · Cary",
@@ -112,6 +102,16 @@
         {
           "title": "Live Jazz in the Study",
           "where": "Peck & Plume · Cary",
+          "line": "Wed · Dec 30"
+        },
+        {
+          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+          "where": "Craft Habit · Raleigh",
+          "line": "Wed · Dec 30"
+        },
+        {
+          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+          "where": "Craft Habit · Raleigh",
           "line": "Wed · Dec 30"
         }
       ]
