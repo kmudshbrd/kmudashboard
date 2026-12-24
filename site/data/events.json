@@ -5,6 +5,11 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "A Creek in Carolina: Artworks by Bobby C. Martin",
           "where": "Gregg Museum of Art & Design · Raleigh",
           "line": "Today"
@@ -38,11 +43,6 @@
           "title": "NCFST Mobile Market 2026 4th Thursday",
           "where": "Across from the Northern Regional Center · Wake Forest",
           "line": "Today"
-        },
-        {
-          "title": "15th Annual Gifting Tree Project",
-          "where": "Cary",
-          "line": "Through Dec 27"
         }
       ]
     },
