@@ -50,6 +50,11 @@
       "label": "This Week",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Sat · Dec 26"
+        },
+        {
           "title": "Chris Pendleton",
           "where": "Slim's Dive Bar · Raleigh",
           "line": "Sat · Dec 26"
@@ -82,11 +87,6 @@
         {
           "title": "Holly Springs Farmers Market 2026",
           "where": "Holly Springs Farmers Market · Holly Springs",
-          "line": "Sat · Dec 26"
-        },
-        {
-          "title": "Saturday Night Lights",
-          "where": "Haven Farm · Knigthdale",
           "line": "Sat · Dec 26"
         }
       ]

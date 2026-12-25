@@ -1,5 +1,5 @@
 {
-  "meta": "2-year performance · quotes as of 00:45 ET",
+  "meta": "2-year performance · quotes as of 10:38 ET",
   "groups": [
     {
       "label": "Metals",
@@ -319,8 +319,8 @@
         {
           "name": "Russell 2000",
           "sub": "Index",
-          "price": 2701.397,
-          "changePct": 20.351462593273027,
+          "price": 2701.3967,
+          "changePct": 20.3514492278037,
           "series": [
             2244.590087890625,
             2189.22998046875,
@@ -374,7 +374,7 @@
             2790.489990234375,
             2750.300048828125,
             2646.159912109375,
-            2701.397
+            2701.3967
           ]
         },
         {
