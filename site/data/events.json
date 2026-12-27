@@ -10,38 +10,38 @@
           "line": "Today"
         },
         {
-          "title": "Chris Pendleton",
-          "where": "Slim's Dive Bar · Raleigh",
+          "title": "The Hip Hop Nutcracker",
+          "where": "Durham",
           "line": "Today"
         },
         {
-          "title": "Ethan Bagwell",
-          "where": "Tin Roof Raleigh · Raleigh",
+          "title": "Candlelight: Tribute to Dolly Parton",
+          "where": "Merrimon-Wynne House · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
+          "title": "Candlelight: Tribute to Fleetwood Mac",
+          "where": "Merrimon-Wynne House · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Jared Place",
+          "title": "Gypsy Jam with Chris Bennett",
+          "where": "Peak of the Vine · Apex",
+          "line": "Today"
+        },
+        {
+          "title": "Sparkly New Year DIY Nail Polish Workshop",
+          "where": "Bear Hands Cozy Creative Crafts · Apex",
+          "line": "Today"
+        },
+        {
+          "title": "Trivia Night",
           "where": "Fortnight Brewing Company · Wake Forest",
           "line": "Today"
         },
         {
-          "title": "Aviator Brewing Company Tours",
-          "where": "Fuquay-Varina",
-          "line": "Today"
-        },
-        {
-          "title": "Cary Farmers Market 2026",
-          "where": "East Park Street · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Holly Springs Farmers Market",
-          "where": "Holly Springs Farmers Market · Holly Springs",
+          "title": "Bluegrass Jam - Hosted by the Eastside Ramblers",
+          "where": "Bond Brothers Eastside · Cary",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "The Hip Hop Nutcracker",
-          "where": "Durham",
-          "line": "Sun · Dec 27"
+          "title": "Fortnight Run Club",
+          "where": "Fortnight Brewing Company · Cary",
+          "line": "Mon · Dec 28"
         },
         {
-          "title": "Candlelight: Tribute to Dolly Parton",
-          "where": "Merrimon-Wynne House · Raleigh",
-          "line": "Sun · Dec 27"
+          "title": "PineCone Open Bluegrass Jam",
+          "where": "Raleigh",
+          "line": "Mon · Dec 28"
         },
         {
-          "title": "Candlelight: Tribute to Fleetwood Mac",
-          "where": "Merrimon-Wynne House · Raleigh",
-          "line": "Sun · Dec 27"
+          "title": "Tampa Bay Lightning vs. Carolina Hurricanes",
+          "where": "Lenovo Center · Raleigh",
+          "line": "Mon · Dec 28"
         },
         {
-          "title": "Gypsy Jam with Chris Bennett",
-          "where": "Peak of the Vine · Apex",
-          "line": "Sun · Dec 27"
-        },
-        {
-          "title": "Sparkly New Year DIY Nail Polish Workshop",
-          "where": "Bear Hands Cozy Creative Crafts · Apex",
-          "line": "Sun · Dec 27"
-        },
-        {
-          "title": "Trivia Night",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Sun · Dec 27"
-        },
-        {
-          "title": "Bluegrass Jam - Hosted by the Eastside Ramblers",
-          "where": "Bond Brothers Eastside · Cary",
-          "line": "Sun · Dec 27"
-        },
-        {
-          "title": "Football Sunday",
+          "title": "Fired Up Trivia",
           "where": "Sports & Social · Cary",
-          "line": "Sun · Dec 27"
+          "line": "Mon · Dec 28"
+        },
+        {
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Tue · Dec 29"
+        },
+        {
+          "title": "Live Irish Music",
+          "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
+          "line": "Tue · Dec 29"
+        },
+        {
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
+          "line": "Tue · Dec 29"
+        },
+        {
+          "title": "Zin RUN/Walk Club",
+          "where": "Zin Yoga & Wine · Garner",
+          "line": "Tue · Dec 29"
         }
       ]
     },
