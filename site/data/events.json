@@ -5,18 +5,23 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "Fortnight Run Club",
           "where": "Fortnight Brewing Company · Cary",
           "line": "Today"
         },
         {
-          "title": "PineCone Open Bluegrass Jam",
-          "where": "Raleigh",
+          "title": "GIRL DROP 2 - NEW YEARS EVE",
+          "where": "Chapel of Bones · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Tampa Bay Lightning vs. Carolina Hurricanes",
-          "where": "Lenovo Center · Raleigh",
+          "title": "Ireveri",
+          "where": "Chapel of Bones · Raleigh",
           "line": "Today"
         },
         {
@@ -45,12 +50,12 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
-          "where": "Craft Habit · Raleigh",
+          "title": "Craft Club",
+          "where": "Chapel of Bones · Raleigh",
           "line": "Tue · Dec 29"
         },
         {
-          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
           "where": "Craft Habit · Raleigh",
           "line": "Tue · Dec 29"
         },
