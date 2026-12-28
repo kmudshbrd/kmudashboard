@@ -5,44 +5,39 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "Fortnight Run Club",
+          "where": "Fortnight Brewing Company · Cary",
           "line": "Today"
         },
         {
-          "title": "The Hip Hop Nutcracker",
-          "where": "Durham",
+          "title": "PineCone Open Bluegrass Jam",
+          "where": "Raleigh",
           "line": "Today"
         },
         {
-          "title": "Candlelight: Tribute to Dolly Parton",
-          "where": "Merrimon-Wynne House · Raleigh",
+          "title": "Tampa Bay Lightning vs. Carolina Hurricanes",
+          "where": "Lenovo Center · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Candlelight: Tribute to Fleetwood Mac",
-          "where": "Merrimon-Wynne House · Raleigh",
+          "title": "Fired Up Trivia",
+          "where": "Sports & Social · Cary",
           "line": "Today"
         },
         {
-          "title": "Gypsy Jam with Chris Bennett",
-          "where": "Peak of the Vine · Apex",
-          "line": "Today"
+          "title": "Lake Myra Christmas Lights",
+          "where": "Wendell",
+          "line": "Through Dec 31"
         },
         {
-          "title": "Sparkly New Year DIY Nail Polish Workshop",
-          "where": "Bear Hands Cozy Creative Crafts · Apex",
-          "line": "Today"
+          "title": "Fantasy Lake Christmas",
+          "where": "Fantasy Lake Adventure Park · Wake Forest",
+          "line": "Through Jan 1"
         },
         {
-          "title": "Trivia Night",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "15th Annual Gifting Tree Project",
-          "where": "Cary",
-          "line": "Today"
+          "title": "Piper Lights",
+          "where": "Wake Forest",
+          "line": "Through Jan 1"
         }
       ]
     },
@@ -50,24 +45,19 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Fortnight Run Club",
-          "where": "Fortnight Brewing Company · Cary",
-          "line": "Mon · Dec 28"
+          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+          "where": "Craft Habit · Raleigh",
+          "line": "Tue · Dec 29"
         },
         {
-          "title": "PineCone Open Bluegrass Jam",
-          "where": "Raleigh",
-          "line": "Mon · Dec 28"
+          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+          "where": "Craft Habit · Raleigh",
+          "line": "Tue · Dec 29"
         },
         {
-          "title": "Tampa Bay Lightning vs. Carolina Hurricanes",
-          "where": "Lenovo Center · Raleigh",
-          "line": "Mon · Dec 28"
-        },
-        {
-          "title": "Fired Up Trivia",
-          "where": "Sports & Social · Cary",
-          "line": "Mon · Dec 28"
+          "title": "Art Cart at Downtown Cary Park",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Tue · Dec 29"
         },
         {
           "title": "Backyard Comedy Night",
@@ -77,6 +67,11 @@
         {
           "title": "Live Irish Music",
           "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
+          "line": "Tue · Dec 29"
+        },
+        {
+          "title": "Music Bingo at Cary Fortnight Brewing",
+          "where": "Fortnight Brewing Company · Cary",
           "line": "Tue · Dec 29"
         },
         {
