@@ -5,44 +5,44 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "Craft Club",
+          "where": "Chapel of Bones · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Fortnight Run Club",
+          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+          "where": "Craft Habit · Raleigh",
+          "line": "Today"
+        },
+        {
+          "title": "Art Cart at Downtown Cary Park",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Today"
+        },
+        {
+          "title": "Backyard Comedy Night",
+          "where": "The Backyard Bar · Apex",
+          "line": "Today"
+        },
+        {
+          "title": "Live Irish Music",
+          "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
+          "line": "Today"
+        },
+        {
+          "title": "Music Bingo at Cary Fortnight Brewing",
           "where": "Fortnight Brewing Company · Cary",
           "line": "Today"
         },
         {
-          "title": "GIRL DROP 2 - NEW YEARS EVE",
-          "where": "Chapel of Bones · Raleigh",
+          "title": "Run Club Farmhouse Cafe",
+          "where": "Farmhouse Cafe · Wendell",
           "line": "Today"
         },
         {
-          "title": "Ireveri",
-          "where": "Chapel of Bones · Raleigh",
+          "title": "Zin RUN/Walk Club",
+          "where": "Zin Yoga & Wine · Garner",
           "line": "Today"
-        },
-        {
-          "title": "Fired Up Trivia",
-          "where": "Sports & Social · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Lake Myra Christmas Lights",
-          "where": "Wendell",
-          "line": "Through Dec 31"
-        },
-        {
-          "title": "Fantasy Lake Christmas",
-          "where": "Fantasy Lake Adventure Park · Wake Forest",
-          "line": "Through Jan 1"
-        },
-        {
-          "title": "Piper Lights",
-          "where": "Wake Forest",
-          "line": "Through Jan 1"
         }
       ]
     },
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Craft Club",
-          "where": "Chapel of Bones · Raleigh",
-          "line": "Tue · Dec 29"
+          "title": "Celebrating Kwanzaa",
+          "where": "Cary Arts Center · Cary",
+          "line": "Wed · Dec 30"
         },
         {
-          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+          "title": "Live Jazz in the Study",
+          "where": "Peck & Plume · Cary",
+          "line": "Wed · Dec 30"
+        },
+        {
+          "title": "Music Bingo",
+          "where": "Fortnight Brewing Company · Wake Forest",
+          "line": "Wed · Dec 30"
+        },
+        {
+          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
           "where": "Craft Habit · Raleigh",
-          "line": "Tue · Dec 29"
+          "line": "Wed · Dec 30"
         },
         {
-          "title": "Art Cart at Downtown Cary Park",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Tue · Dec 29"
+          "title": "Tipsy Spelling Bee",
+          "where": "Killjoy · Raleigh",
+          "line": "Wed · Dec 30"
         },
         {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
-          "line": "Tue · Dec 29"
+          "title": "Fainting Goat Run Club",
+          "where": "Fainting Goat Taproom · Fuquay-Varina",
+          "line": "Wed · Dec 30"
         },
         {
-          "title": "Live Irish Music",
+          "title": "Music Bingo with DJ NYCE Danger the Entertainer",
+          "where": "Abbey Road Tavern & Grill - Apex · Apex",
+          "line": "Wed · Dec 30"
+        },
+        {
+          "title": "Pub Trivia w/ DJ Ray",
           "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
-          "line": "Tue · Dec 29"
-        },
-        {
-          "title": "Music Bingo at Cary Fortnight Brewing",
-          "where": "Fortnight Brewing Company · Cary",
-          "line": "Tue · Dec 29"
-        },
-        {
-          "title": "Run Club Farmhouse Cafe",
-          "where": "Farmhouse Cafe · Wendell",
-          "line": "Tue · Dec 29"
-        },
-        {
-          "title": "Zin RUN/Walk Club",
-          "where": "Zin Yoga & Wine · Garner",
-          "line": "Tue · Dec 29"
+          "line": "Wed · Dec 30"
         }
       ]
     },
