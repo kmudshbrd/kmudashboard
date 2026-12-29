@@ -5,6 +5,11 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "Craft Club",
           "where": "Chapel of Bones · Raleigh",
           "line": "Today"
@@ -37,11 +42,6 @@
         {
           "title": "Run Club Farmhouse Cafe",
           "where": "Farmhouse Cafe · Wendell",
-          "line": "Today"
-        },
-        {
-          "title": "Zin RUN/Walk Club",
-          "where": "Zin Yoga & Wine · Garner",
           "line": "Today"
         }
       ]
