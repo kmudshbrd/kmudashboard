@@ -5,6 +5,11 @@
       "label": "Today",
       "items": [
         {
+          "title": "FestiBull of Lights",
+          "where": "Durham",
+          "line": "Today"
+        },
+        {
           "title": "Celebrating Kwanzaa",
           "where": "Cary Arts Center · Cary",
           "line": "Today"
@@ -37,11 +42,6 @@
         {
           "title": "Music Bingo with DJ NYCE Danger the Entertainer",
           "where": "Abbey Road Tavern & Grill - Apex · Apex",
-          "line": "Today"
-        },
-        {
-          "title": "Pub Trivia w/ DJ Ray",
-          "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
           "line": "Today"
         }
       ]
