@@ -5,13 +5,18 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
-          "where": "Durham",
+          "title": "Celebrating Kwanzaa",
+          "where": "Cary Arts Center · Cary",
           "line": "Today"
         },
         {
-          "title": "Craft Club",
-          "where": "Chapel of Bones · Raleigh",
+          "title": "Live Jazz in the Study",
+          "where": "Peck & Plume · Cary",
+          "line": "Today"
+        },
+        {
+          "title": "Music Bingo",
+          "where": "Fortnight Brewing Company · Wake Forest",
           "line": "Today"
         },
         {
@@ -20,28 +25,23 @@
           "line": "Today"
         },
         {
-          "title": "Art Cart at Downtown Cary Park",
-          "where": "DCP Academy Pavilion · Cary",
+          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
+          "where": "Craft Habit · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Backyard Comedy Night",
-          "where": "The Backyard Bar · Apex",
+          "title": "Fainting Goat Run Club",
+          "where": "Fainting Goat Taproom · Fuquay-Varina",
           "line": "Today"
         },
         {
-          "title": "Live Irish Music",
+          "title": "Music Bingo with DJ NYCE Danger the Entertainer",
+          "where": "Abbey Road Tavern & Grill - Apex · Apex",
+          "line": "Today"
+        },
+        {
+          "title": "Pub Trivia w/ DJ Ray",
           "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
-          "line": "Today"
-        },
-        {
-          "title": "Music Bingo at Cary Fortnight Brewing",
-          "where": "Fortnight Brewing Company · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Run Club Farmhouse Cafe",
-          "where": "Farmhouse Cafe · Wendell",
           "line": "Today"
         }
       ]
@@ -50,44 +50,9 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Celebrating Kwanzaa",
-          "where": "Cary Arts Center · Cary",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Live Jazz in the Study",
-          "where": "Peck & Plume · Cary",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Music Bingo",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
-          "where": "Craft Habit · Raleigh",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Tipsy Spelling Bee",
-          "where": "Killjoy · Raleigh",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Fainting Goat Run Club",
-          "where": "Fainting Goat Taproom · Fuquay-Varina",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Music Bingo with DJ NYCE Danger the Entertainer",
-          "where": "Abbey Road Tavern & Grill - Apex · Apex",
-          "line": "Wed · Dec 30"
-        },
-        {
-          "title": "Pub Trivia w/ DJ Ray",
-          "where": "Doherty's Irish Pub & Restaurant - Apex · Apex",
-          "line": "Wed · Dec 30"
+          "title": "New Year's Eve All Day Party: Countdowns Around the World",
+          "where": "Durham",
+          "line": "Thu · Dec 31"
         }
       ]
     },
