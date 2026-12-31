@@ -5,56 +5,15 @@
       "label": "Today",
       "items": [
         {
-          "title": "FestiBull of Lights",
+          "title": "New Year's Eve All Day Party: Countdowns Around the World",
           "where": "Durham",
-          "line": "Today"
-        },
-        {
-          "title": "Celebrating Kwanzaa",
-          "where": "Cary Arts Center · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Live Jazz in the Study",
-          "where": "Peck & Plume · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Music Bingo",
-          "where": "Fortnight Brewing Company · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
-          "where": "Craft Habit · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
-          "where": "Craft Habit · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "Fainting Goat Run Club",
-          "where": "Fainting Goat Taproom · Fuquay-Varina",
-          "line": "Today"
-        },
-        {
-          "title": "Music Bingo with DJ NYCE Danger the Entertainer",
-          "where": "Abbey Road Tavern & Grill - Apex · Apex",
           "line": "Today"
         }
       ]
     },
     {
       "label": "This Week",
-      "items": [
-        {
-          "title": "New Year's Eve All Day Party: Countdowns Around the World",
-          "where": "Durham",
-          "line": "Thu · Dec 31"
-        }
-      ]
+      "items": []
     },
     {
       "label": "This Month",
