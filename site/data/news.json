@@ -4,170 +4,22 @@
     {
       "label": "USA",
       "color": "var(--dial-slate)",
-      "stories": [
-        {
-          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-          "source": "AP News",
-          "time": "1h ago",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5"
-        },
-        {
-          "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-          "source": "NPR",
-          "time": "7h ago",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0FjTGxUY2twT3hYbjRoVGVGblduZXBtX0tXcTNzRFJweFpsY0tHUDREaTFJa2RYODRIRnF6bEFkZkdHOVpWX1VvcHhGb1g0amZ4ekxGSXRWc1I0R3F0WGxVM0g4bExySFVIUkxKXzNWTlJPUUt3Yl9sVktHcU1CVw?oc=5"
-        },
-        {
-          "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
-          "source": "The New York Times",
-          "time": "8h ago",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNODQ4cy01R1ViRkR1RUctR2hFVDFmN2JFdVA3S0NTQTl3TG9maklIQWpreS15LTcwc2k4X09aZjVaQXF3ZUJ2VVRrakxkN19UTlRmX1FoNnhHekVublU2RkhiMFNrOTBVdmlCdHJueFJ3QjFtaXBQSTlENXg0bURrVEIzWkVtdDg?oc=5"
-        },
-        {
-          "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
-          "source": "PBS",
-          "time": "16h ago",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUdjWmx0TU51YWJZUjZOZ0hER3JqY2Ewa2ZhaGlPSmFWdHRGeC10aFpnY2lhZTJGb0twMDM4M2tFejBsNzBucXhsODJtVWxGbVFTeG9oOGIyTURzWUpkYWRQcjFRd3cxRFRERU1YZWZQWndaMHEzanpLQWFSaFhWZGFaZnBzT3JBSHpfQ0RDUTVDYXByV2J2aUdtNnFNSWYxZHpYa2NLM0w?oc=5"
-        },
-        {
-          "title": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest",
-          "source": "The New York Times",
-          "time": "6h ago",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bHhJeDcweENNU2pIYzJzVzU5VWRXcmVPZTFieHc1TWstbVNFTW01aVZJbVhDS1c3b2cwYmNQUFZVWC05X3VZZDF1Y0Z6NFo1N0ExellNTU0tNTNjUDhfVEp6YWJ6MUVPM21adU84a1B1Wlk5ZjlaRGFfZ1FBUQ?oc=5"
-        },
-        {
-          "title": "New Year’s In L.A.: Torrential Rain, 60 MPH Wind Gusts, Flash Flooding & Maybe Tornadoes",
-          "source": "Deadline",
-          "time": "2h ago",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuMU1feUpJUXJmMld6Sm1MRy1OcDgxQVF2Rk4way1uT2EwTWxyajl2SUxlZ3hVbm0yYk92SGhTV0M0MGVpb1M3S0ROZUJodTVmY1FUZEZsbEJKd05qazZ0dTZRbDh5eDBYSFRaVkFteVY1NWtIMkdBei1R?oc=5"
-        }
-      ]
+      "stories": []
     },
     {
       "label": "India",
       "color": "var(--dial-blush)",
-      "stories": [
-        {
-          "title": "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
-          "source": "Live Law",
-          "time": "10h ago",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVE56M0hUUnY1QmlDYk1lS3VJY1RGRWVnYUoybmRCeUo1SFJlWFJpdnlwRGEzNGJiNU53M0lNRzQ2VjRYUkdkZlN4S3owdU9pcFhjRDk2dVd2YmJSVG9QaVQzUlZERUFZemFGNXAyV1hFdkk3X2YwbXZWclcweUs1ak5xcGdUSHV6SlFLWTJXOFVGWW9pM2NJeF9GM05ldXlBUlhlMXF0QTJlSEtFUU9wZm1vbElEaEpnYXpTbGRxSWNWbjVKSjIxb0RKNERVd9IB0wFBVV95cUxNRHdsQWM5RWR0UTlRQkVMLWpZTFREdWtrOWlwYnp6ZFRTeS1EN2RmNnQ1Q3oxWTVDUndINHRIdnBQMGhrUXZTZjZxZjhCSE5LbXE1eFJWREdIdjJXV2kzNXNRWUhWRkNTbFZOUEdlRVhmS3ZnSmoySE0wU1NJT196T2VpNjZYTUxuZGoxdFM3NDh1ZEN2NEJ6MlFsODktU1poWmhlTDhBRGdqUUFaTGpsWkZaUVRpOUUyMzhUM1JUUXVUQWt2akJuaFJBdld4NHFKRTB3?oc=5"
-        },
-        {
-          "title": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
-          "source": "The Hindu",
-          "time": "3h ago",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWUlrQU1LLW9aVlJPLWRFT2RIZEF5X3YtUEVWcVpraFVRTGh5UUhmY3hQYkZCZTdNdTFYRlpSVDduYm9QTEV6Q2ZkZE10aTZnZGJJYWtZWmc4c3pfMTZaZThYTWp4c0Vpc1VCR2UwNUxHWFNUYjhqeVdiMHlLMm1GNGhJZ3A4dWhQME9YMndGb2s0RFNVSHM0MTBfMjJfNTdZc2RGdXJfWnNzdldqWEdoajVKUEF6cUhUdHZaUVFTN1VvS254blNKUlZCU2tsQzZxMm8zUVJBZ1hzWlptQ095MXMtMEF1SEdiaVBCU2hrWEdFRW5OUWfSAfwBQVVfeXFMUFZiRFBXNmEzUHBidkktM3lHMENtX3VyNGlES1RmQzlNbFRDQkltOU1VZGdUa2ZfVDRoT0tUZDVOVE02ZHNLZExGb0d5al92dEdaMHlKZlljcFdITnVqbGN0MEVDNmxKeXcwQzNZTzRHOHpRdnY0ZWtUU0Q3WllueUxoWGJ1NTdQVnRndVhHM19mVFhPZVNuMmljUVo1eUFNM2ItbHN5aHJtNUlITk1wSXlOeGx4ZXp6X0RNV3l2SzVBVTBORjVPbXVBdlNRVVdUWFRSTE9qaXZQX1ZBVzA4WHFzbWhZUGlsTG44cWJrVXk2aFFBM205QXNJa0ZI?oc=5"
-        },
-        {
-          "title": "7ft snow, failing health: Ladakh village pleads for evacuation",
-          "source": "The Times of India",
-          "time": "11h ago",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3RQdEpBU2ZIRVE1cDAyWG5tZVU1NkcxS0YzTjVUdTJmMURoRlJPYWxvdnNGYlF3WV9sWURwZ1Yxc1lMd19ZSDAtOVN1NFVJbldCSk1qNGQ4YjdnTHNaQktoUVZORzc1dC1ZOXV1Mjd0VlIzYzB2aHNYVkFPY2k5Zk9XcnZvWHJWbDV6d01ZVGRNb0xCbG9IX3JYaERGdmFGT2pNVUI3WWlkTV9PVlM3QXNWdGk0RXhzcU01SEZ1OTJmRVdNOHpz?oc=5"
-        },
-        {
-          "title": "'Why is religious expression treated differently?': BJP, JD(S) back suspended cop, slam Congress for 'appeasement politics'",
-          "source": "Deccan Herald",
-          "time": "15h ago",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFpQM1poYjV2a01RWjNrb2VXdG05UFlUNW93cXZReHNtTFhkMnFnNVNJTWJ6bU5XNzdCYzZDb2kybEM4N1Q1LVJ6U3pTU1hCTnBYQ1JZemNfc3VscjhyM0JqelViY2pSelFIUVFvNHc4OVpOSV9kSGVvT2t0OFdLTS00dmloWWVtVVh1SGMwbHk2dnlEXzJQNm9SWkJaVHBaS2N2aWppMVlLRXZVdDN1THNQUkx2ZjROanF6bkZFSkNDa3N1T0VUNVJsb3NQeGducWZzc19SOWJkeVJRWkRnNFV0OGhqLVFFakVDZFRranNnTjFhTVBnZGhB?oc=5"
-        },
-        {
-          "title": "Madurai Central Prison riot: Prisoners leave three jail staff injured",
-          "source": "The Hindu",
-          "time": "13h ago",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR1VIRWtZTHc1dFNDeDctOTVudWh4eER5QUpaY05ZSU5MUi1pZjNtUWl1TUVIM3FhS3lNWWJiQnNQZTA5UU9WOXJwdlB5UFZkd0N3RWNoMlU0OExTZXNqT0dpS2UxMTlaOHBVNVR0cEdwb1FtY0Z1RXRSLWxkbFBzcFFRVHExQ1N0NElzdi1Ua0R5UzlXYmtXMGhHNTE5Tk1kelBmQmNpdzhkdmlyZVQzUDdHVm90eWhJQkwtbHBEb3V5dUhkeUZWX2R3bWZIUUdEeWttTHhSMNIB3gFBVV95cUxPQW5xaUpyOXJjTUNuT21iSWRyaW1fYkJuRmt3MFB1cVJxWFV0NlplckpxN2hXdjluVEtZU2JKeTBFOS1yYW80VnhnRm5DVWY1SThKQ3VVWW9vMzAzVTVWTjA5S3EtdmVJajVidDlkWlRRcURlVDNJTC1ZMl9pVXh0a3l4R2VOZWFyM1ZrSjdHNk1oSGRTWVA5dllrN1VWc2NYRDBLTG5zazdzcXNLU1c0OEhhR0xiRHp5WU13cHdyc0FTT1JKNVRPaE5ON0VJd3NNOXFOTFZncG9WQlpRbVE?oc=5"
-        },
-        {
-          "title": "Condoms, Sex Toys & 50 Guests At Luxury Villa: Kochi Cops' Drug Raid Uncovers ‘Couple-Swapping’ Party",
-          "source": "News18",
-          "time": "16h ago",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWFBLdk5MQkU2MFpvODdiR29YdnZpMnpEQlN2UWF4d1VfMy1GXzRsaXJPb202eUx3ZEZYUEg4WnBHcDZyclBwNGNTUmpOV3R5QlJ4V1BuaFZCQ19LcS1lRFRGQnFIamN3RzNzZDF6a0dRS2NJT3BHdzV1amNHZWFOaGNoMVVQV1VMenJ1X2VpSTV1My1pUkRicEk2RXdoRHhRdWpIZXNCQVE3R2JHQ21EM0U1TFVsZWpKQWJIa0pzS0lzeE1lcXZLYTAtV3hVYjVwZUdCdTUxWjZjLWtS0gHiAUFVX3lxTE5UcTVLRkttOEtONk1EWDQxMktJTXRJa2lIV0VoTGZPNlJtNFY0MkJkaURMNzVlVUF4aUoyZ013aGZMLVMyZUZ3enh3d25zeEZTMWQ3NTZ4cGlpS251REQtZ0YyZnpxQjlwc0FYV0VqMUUyODFUV1RWaS1qb2k3a1pCNm9zLXl4eGVuTENaRkQ3Q3pKbFN1LVNuZXZGNUVyWEFxNE92NkFTMU5PNTZyT2Q4OFVPYWIxUVhzOWhYMExqSXkwVE1LLUl4bGtFa3VydWkzZ2s0Y3phYkR1QWhoWVVDLUE?oc=5"
-        }
-      ]
+      "stories": []
     },
     {
       "label": "World",
       "color": "var(--dial-sky)",
-      "stories": [
-        {
-          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-          "source": "The Guardian",
-          "time": "7h ago",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5"
-        },
-        {
-          "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-          "source": "The Washington Post",
-          "time": "7h ago",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHVFMkZlMFEtb2Zod3AwamdBUms0THZUM0h4MHBtUWdJcEpzdXY1VnZmNUJpa2NMMldmYUQ3X1BUM2o1TEp3aUlaWXBlaGFXY2oyOTAyWnl2Q05kdVJEZGxoYWh0THFFdHJsNmpBNVZaYjQxdThCcnlUQlFRZkxNYVg1QVJRN3ROS0EwUTdLODU4V0lvQVdxMThhRWs5MFloNHlCS05jNFpmNm03cVd0emhhaG8wUVM3TE54ZUhR?oc=5"
-        },
-        {
-          "title": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning",
-          "source": "Bloomberg.com",
-          "time": "6h ago",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5"
-        },
-        {
-          "title": "Netanyahu denies knowing about any Cuban threat to the US or briefing Trump on issue",
-          "source": "The Times of Israel",
-          "time": "14h ago",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2x0XzVCUXpzbnItS3JBUzJXU1JqQkdwYWM2bzZGVVByV3ZVLS1mckYyU3c2SGJvbV9DbnZUamhETjR6bXd4OEFIMmx1NGV6Q25BdDJnaDhCRTFhY3pDNjNzdk5PVlZtV2RjNzRTOXUtOVJ2b0M4M29xYUlsS0xER1NMVlphbjdGXy1OR0RtOTZVZDhQMHR6dzNmUktLaEwtUDUzLWVjVDZiYkdiT3JBd2xqM09Ud9IBuwFBVV95cUxQNXVQUzRYRmtaR2FLN1pWV2g2ZHR6TzczVzYxTGtvTVR2N2VHd1BPcHNyNXdYd3QyOUw3Q28xZ2E2NmFBWXpOb2pnZkZUS1NDUTgwa3E2UkFVc3k1VW5PTjl3WUVzdkZ2NEp5RHVVc2lIbjdJTFJ5WmRYUENQSGhJS1ZBMU42ZThoQ0tTTXE1UVpqREtwOXVZVjQtdkRPeF9Td3BsU3hpVlE4Y2NBcGZEaUo5bTZjYl9qcjQ4?oc=5"
-        },
-        {
-          "title": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians",
-          "source": "CBS News",
-          "time": "16h ago",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5"
-        },
-        {
-          "title": "Flydubai co-pilot faces trial after attacking captain with axe in 9/11-style suicide plot",
-          "source": "NBC News",
-          "time": "17h ago",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV9ZdWNBWk9LeUxIREloVGRYcmdxSTVONHcwMWxUNEk1ZjRnSy1NOUVHV0RzdWxBWmlBWV9qQlpKOXFrYmJJcGV1Q2RHQzhuWnpvSE05T0ZoZXNfaUkwNHZlVFpuM3ZMTVk4ZFZ2SmZFcmdQdElhM2lGbmNwWVp4V2dOYmVqZTlWSUJFVmIzbnRRMXZ1cjFzalM2VkN0djM0MDZncFRwMm96RFM0cXBsQ01VY01pT1U1UGJ6cXJTTQ?oc=5"
-        }
-      ]
+      "stories": []
     },
     {
       "label": "The Triangle",
       "color": "var(--dial-sage)",
-      "stories": [
-        {
-          "title": "US military strikes on Cuba spark protest in downtown Raleigh, NC",
-          "source": "ABC11 News",
-          "time": "2h ago",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDBNRVB4NnNxWFk4cUdsOU94czR3bVRNZ1FRbnNxVm91QW83di1EemRJRHJzb0tXcGlic1ZCaGUtWkJleE94UzR3Z1ByWURpTzVPOXlIOXhEN3AzTlRVMmN2OHFYdk5XeXAzbVJqbWROY28tS3NuX19XRXVyRUxmZk1CUjBZOFc0Ym1McHBlZUdPbDg2d0HSAZsBQVVfeXFMTno3SmVyWDN1OHlTblk5bFBpZlN4UXl3YzNSWVlaekw5QWFJSXNTbEV6bHo3SkcxcWtjRHgwNTZoeGtkdkp6T2dxTEhFUmVIRE5nZnl6T3ROekhMdURuYUNWWndnejhaSmMycGNRV2ZWaGlsV0F4ZUNvOGpzNUpWNUJKLWdnWEpQWnRzaHJVS3NyeG54anNVYjJIeUE?oc=5"
-        },
-        {
-          "title": "Raleigh crews extinguish fire in large home near Carolina Country Club",
-          "source": "CBS17.com",
-          "time": "10h ago",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcjRrcWlDaEN4U3lCVXRuRUJPdTAxenlpWXVyY0tGOEliTXFINmU0cDh4MERVck1QS0ZuQnFtUThKQWduQ0N6RlA0Rm1kd3NVUWI0MEJfM3Rxd0ZsVEd0dGZkNmxvb2RIc0cxZmpGdzU4V3Y3ZS1mVXR1Rk5wZC0yUUIyM29ONFlTYmhOQkFhczBuUWNHamdLSXdQa0lOaWJTTmpuRW1GeWFTZk1GaEd3LXJCOFQ3VGg2YVZwVkVGTldhOElE0gHKAUFVX3lxTE0tbTBrTTZiWVFodm1aUnBsMlU5Z2x3VmhLTlhtRURrNk5VOFQyalNSZ244QzN6WUFyX2s0N3M4M3FXV2owNmNoZllMekRnc2puT2w0OWE5SkNWUms0Qk11UVhOWkVkd05QUDhUQTV0ZjYzc05pQmNHS21vOFBnbUhuWUVHendPQWFvNnkwdEdZRV9Rbm8xNVNpVE5fUVRnXzZQZnFQNlpXaGpqaVRqTDFZdjFGUjdRc0ViQkJTYm04RTZvd0k5ZjlkLWc?oc=5"
-        },
-        {
-          "title": "Men’s Lacrosse Releases 2027 Schedule",
-          "source": "University of North Carolina Athletics",
-          "time": "13h ago",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1lUV2VUcGl3SmJQVGFMeUlkY2RyaFdzZGkwaXRkRjB5aW9temkwMVNzYUVCYkdBamZCeFJUZEdYSm1yQUs3aFdFdGNZWFZ4bHRHYTJUazJSV1lTYlE1SnEyTnRlS3JvQnhMbWUwRkZvOEszY3NYYXpuNUFSaDcwQ3RDZVJNZEt3N1laU2c3bw?oc=5"
-        },
-        {
-          "title": "Photo Gallery: North Carolina vs California - ACC basketball",
-          "source": "Raleigh News & Observer",
-          "time": "5h ago",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yNEpoXzJDVkg1VUstZVY2UTVQT2h4bEMwaXFFZDVkZ19RbjZJZ0VQT1hiWE9jMkxSTkMwM0tIVkxfQjRCRGw5S0hZMXhGUXFsZFdEQjVfUGhVQTlaMjNZTWNqdm5fRXRI?oc=5"
-        },
-        {
-          "title": "Obituary for Billy Ray Stewart",
-          "source": "Lea Funeral Home",
-          "time": "1h ago",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4Um9YZnMyRGJnbGdZQ1NwLW94VUd5OURuWUwwVFJXUURfVlJVcGs5T3oydFFubGp0enprdmJYeEp1Q1NVZzZjc1JQNHRrNGxlX2lXcUFMQThHZmNsTTU2U01OWQ?oc=5"
-        },
-        {
-          "title": "Obituary information for Edward Eugene Rose",
-          "source": "Clements Funeral & Cremation Services",
-          "time": "19h ago",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0JrRnNDY3pKV1JWdmc0bjZwZ3FneFNjbF9XTmJtRWhQWVF6bnNWY2VLeUZMamVRVndBbVFaRmVTVzNKMHl6cGh0d0J0MUNCR1JpWnFUc3pLTGt5dklFVkhIdWUwWE43SG5DV1c1d3RsMWJtZnN2VzlSdmp4bFRzMzZSVWJFU2pOR1E?oc=5"
-        }
-      ]
+      "stories": []
     }
   ]
 }
