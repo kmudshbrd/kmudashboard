@@ -4,22 +4,170 @@
     {
       "label": "USA",
       "color": "var(--dial-slate)",
-      "stories": []
+      "stories": [
+        {
+          "title": "Planning commission approves Trump's D.C. golf course overhaul in New Year's Eve hearing",
+          "source": "CBS News",
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNlaXdXRGJqd3J5T3BneVBtcWxtWk1sZ3BtN3k5WTMtLTI3aFFXVGVJTzN1M0wtMWJwV2IzUkpzeVdab01LQ3d3WWhYcjlhenZNOElDSnBhOEJrSjFCWFZCaGxub1hBN3BvU1A0RnItT3JXZ3JpalRGQUJnM3lxUGpTcTc2Wl94c2p6TGdnZFpVZXNRLW5NSmZ3?oc=5"
+        },
+        {
+          "title": "El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado",
+          "source": "Los Angeles Times",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5"
+        },
+        {
+          "title": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+          "source": "AP News",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5"
+        },
+        {
+          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "source": "The New York Times",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5"
+        },
+        {
+          "title": "Chief Justice John Roberts calls for ‘mutual respect’ in divided Washington",
+          "source": "NBC News",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmkyVU5JbGpjN0gtbWdPOC1xWktaRnZvNVFfX09qUFQ5WkJJUTJZbVd2cXptRkVTd0puREtEOWtvQUh5MkFZYUc4bEJXWXZ2b0N2QW93Y0lTZnNxbWVMVjdPLUViQnBjZHYtSFI0aUlwRFFZTnNQdGF2WXpydzg0YjU0SHdtM2JRZlphOUtJOFBRS00tQ1ZGYUFfUUFqS2xiMWxqQmZ0cWoyZGZxSWFTQzZFM0FCbUI5b3czcnF5bGIxdw?oc=5"
+        },
+        {
+          "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+          "source": "The Washington Post",
+          "time": "0h ago",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWEweTlpTnkzUU42bzFKMHlsQjBFUnJNYUFCSVBHYzVadXVONmNJVGd3bHdxcC1XSHpFODl2d1ZnYVRMYzNLbHlzbnZibldYbHhnVWFXc1hYb2RLdzBFQXJxT2FqdUhvdTgzTERmMGJvbll4UkwyQ0VMRWkxUHFoRFZYUW9XS0pQa1ktREZWSm1FSUlrYXFxOF9kekt3b0tKaXFNakJhZGVUVjVqRlFjNmphYlc2bWtxd2xMaEFMalBBd2dq?oc=5"
+        }
+      ]
     },
     {
       "label": "India",
       "color": "var(--dial-blush)",
-      "stories": []
+      "stories": [
+        {
+          "title": "At least 65 dead as avalanche hits village in Indian-administered Kashmir",
+          "source": "Al Jazeera",
+          "time": "11h ago",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOHRoUk5adXBIMk9jVGRJcGtreW1tRUJBeWNDMUlpdUV4WHRhTTVIcThqNjEyX251Tldta1ZudzdGdUFpTXJQbzdxdG5RRFBoMjRMLTYtcnFOekEzTXpianQ3OTgwQWlSblEwYUU0QzZxSldMbFJIU3ExODRsZ1lwaXI2cTg1SFlOWU1VWm1NRUIwdW4xLW9PU05rRG03Y1JlVWJQWFppNDVYZ9IBrwFBVV95cUxNeHNuOXBZSDgtNWpXaXg5REhLMFRCSjhMbEdTX3FXOFdRaUZURlRYLWJFWGJ0OEJONm5mMmY3c0lQMWwwYWpLNFNQUmtjUWdFTjBKNTVlczJqZGRpZ2tRT0pNM19qZVZ3N2RjZ0UydTlST193VDE3bm1JSVB4czFxMzlBd0d0WTJraVRHNm52M3ZhODREbk9NV0cxclNOMlMxbmlsZW5IZTJXcGtjTzZV?oc=5"
+        },
+        {
+          "title": "Justice Sharma takes charge of Delimitation Commission; Congress calls exercise ‘pre-cooked’",
+          "source": "The Hindu",
+          "time": "17h ago",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3RZYUJaMTRJSlpYd21RX1FOM0huWHdCemhxa0Vwcm9admI2emhiYXVDaVNVLVZyWF91cEk0QlpxSTRydE1PdnRXWlU2TWwtRFM1QzVDWUlMbDZCR2VzSGtmUnNBcWxUZ3RkMk1xSnFBbW9EYUJ3aXhfY3ExU0huVk40dW1mV2pZb3J1MDIxZzhLcjlwbGlFME5SQmM4SXFuNEJjNkozN0FxQ2xJUnQ0a2g5STJZX0JsTDhMd0ZKT3FRT2kwelZ4c0RVNFVUdkXSAdYBQVVfeXFMT040cWM3REJIXzVIdmV3aUtZMHpTcWt5LTJxalFEV2Nvc3RERERpT0o2ZXFLSTNVcUZFOHZQcnJHOXRNanNmU1ZTLWN6YWIweTEtbEdpcU5PTW8xWEhZcW9leGlud2JjczBHc0JwenNZOG5MOW43VWk3V090c3RDcHVpa1UwbFJzb21aSHFtU1hLcjhVSEhwMlpCNXp3Y05nYTdnYjlrZzdTWWdrakV0TUFjYjhsSmZHUlI4T2dBeDZKNExzV2J6N2pDemJUcEdOd0NFWXk5dw?oc=5"
+        },
+        {
+          "title": "New Year celebrations LIVE: India rings in 2027",
+          "source": "The Hindu",
+          "time": "4h ago",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDlUeGVSa1NNTUFyZDhRMC1CbE1rY01WRHBhUmFSX20zU25lbDhNYzFpWG81M1ZrR0JZYkhYSTNrd3R2a3BBd1RHSW5TM2tRTDJVQjhDTWVwa0RrNjcyMFFKODVRQTBUU3JyYWg2dWdLejV6U0ZsX25xV2R4ME5iMGRlaEFaemRHTVk3NDBTUTJGbkZRS1dBSkdfV0UzeUZablVESkhR?oc=5"
+        },
+        {
+          "title": "Trade deals bring New Year cheer! Swiss chocolates, Scotch whisky, beer, British cars, wines & more to ge",
+          "source": "The Times of India",
+          "time": "11h ago",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQUDNJc3dNbHdpSXBlWVpwMzlSdEUxdjFsbjA1OHBlcTFNZFIxc1d4YjBEei1uTmhiVWdZVGpIemVHMVZRMUNobl94bnE3cDNpalE2ZnhIOTZGVTkxNld1M242aDFtSlJRM3pxV2hTOHhicVNQalZ4VDI2ekNzVjE5Wmt0UmhyTjZmZ3hRbGpkNXc2VDRCRzYwQjM3VkFHbVlOcFhPclFzSlNTVjBqNEZaUTA1aE9rekEzb3Mzdm1XRzc2QlFFN0ZVRW95VmFmbnlBUUlsRjdYa2otWTd3QzRlcEV4MlI2X252eTYteVVVQWRMaDlLRlJfbkZvaE5tMDJoNk1rT3FGTkNoYkkxU3c5UVppdVVrUXZROUVKdkdXdFQ0Z2NrRU1ZOXdGRWQwX0VMeDZkYS0zdE54TjVUOTk0cDhSREVWSGM?oc=5"
+        },
+        {
+          "title": "National Commission for Men Bill proposes legal safeguards, counselling: What it says",
+          "source": "India Today",
+          "time": "10h ago",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXRCamNfajRjTGoyRUtiY0JEYjd1WjFleHFOWGVhTFBkZloxWHpXNzQ5cDk5SHd3R09Cb3JmdjNVeHZ3ZDBHYzA1TXZpa25zX0xySlg2MXh1U28zU3AtakdFX2tZeklTZldzLV9RV1NXUHQzYmZINHlDb1VwR2RnUTZ4d25rbTg2RU8wSGRvWE9nNFpaaER6akR5aGFybnhCdzVTdWhqaUszS0g1QlI3MnE3d0lGalgzM2dteUVrbjdfT0ZRRzIxZ1JWSjltbjduNGQ4Um1xZ0hfTExWLXFFRkg2X185Z9IB6wFBVV95cUxPRWdKcEdUa01KclNlYU1ocENLSWlIWmpkdVdKTWZiNWoxZFFHV0V1UjZ6ZWlNU19vTllDaWN2MUNXM2FTMjNCZGhtTi1CMUY2ZWJMcGJGRUxKbS04dFBubDlLVk1YUU9VSjJ1TUQ3TVdfWmttZEx5c250dVVFM2V1SDNuSllfRnFyYVVmZm5KOXFXZTVpcFo2VFVZRHpzRzYyZ21EaUtnMkI1N29yVEtlcXA0ZHluQkpDV0VMN2JGUElMY1NKNXlReFI2QUlvLVBXMFUtNDI2WUVCdVFCVEVXTFJkTXhUTGhNR3Br?oc=5"
+        },
+        {
+          "title": "BJP cornered 72% of political donations last year, even as inflows fell by 60%",
+          "source": "Scroll.in",
+          "time": "1d ago",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW1MM3NkOXRDcW92OV9JMzRBV1Y1Ukp0aTAxUzRNZU01S3o3ZnlSVVpveXdDNWRHd2QxNDd2UHhYRzVxd2xBSDF3R19SZFl6X3BWUjc0WUpoYTZGRE1qeGFoc2Z1YkV5ZFNsRUV2RHVKVUhFWENlWWxlRVRaZFBXMFl0S0c1VVE0bFl6WTl6Y25uc09hMEF3Qlp5SkZJV3NSRFhNYUtLRWNaeVRWQlHSAbMBQVVfeXFMTVZSSWl0OHlDX2tEcEtIdWZYaXlEQVJqV3FuckVlN2s1R3hkel9iUGFKUDlJYWhFOEJjTXZFUjY2UElpa3JmV2lVd2VuMncwbXRIZVhYSldFckJVVXlpMVFxWDBPTjV6emc1TGctMURtcjBibEIyemxoS29EUWNBQ2lheUNTQW83OWZ0eXFCVnZHd2hicXh6RG04Y2gzYkJzS3RuVlM2OFdWSzhMTVg2RHo0eGs?oc=5"
+        }
+      ]
     },
     {
       "label": "World",
       "color": "var(--dial-sky)",
-      "stories": []
+      "stories": [
+        {
+          "title": "New Year's Eve celebrations ring in 2027 around the world with fireworks, concerts and bells. See the photos.",
+          "source": "CBS News",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5"
+        },
+        {
+          "title": "'Germany sticks together' says Chancellor Friedrich Merz in New Year's address",
+          "source": "DW.com",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnpkYjI2RnZVUGZHanFrVlhfbGlVMVdaQkRVLTF0TFVZRjlUR1pMc0dOWkpoeFYxLXhVUjhFRmJiM1ZIaF9sWmFfUUpKajFFbm5fTDA5cWlQbm9TckU5c2lTbUZtZ0tXQ3hVdDM2a1FrWU1PSFZhX1hxSHZJOGM1bFNtZGFEWDl5TjZKUVJ5ZUHSAZABQVVfeXFMTjhNd2Eyd0wtQlRNNTFtLTlmWlhlblhVcUk3NjhNTTZtWTdIeUlkZl9KYVJoUDgyUy02b0Y0TDNBU0RlQ2VBYXBia3h1OFNSa1AyTjNnRUJxVkhCbGtVWlVXSnloMHNSRk43aW5TT05JMl9nSmREbGxzRm5JTmI3bkJGTWZpT1NETDNQSTY4Mjlr?oc=5"
+        },
+        {
+          "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
+          "source": "Reuters",
+          "time": "6h ago",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5"
+        },
+        {
+          "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+          "source": "NPR",
+          "time": "7h ago",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXZ2TW9HTlpFM0d3WC1LcE9OTVVsR29UdHo1N0pSZ0I2Q2xfajdEQ1A4RlpCdXhoVzVtSzZiQTYxWFg5U0ZVVDJodXpFQ2xlbXdmYmRkVlhrdnZWNTRvdDlpSGlWMGVJbkVVNlVvRlRjRHkzcFNITENmczFFVm94Z0E2cEs?oc=5"
+        },
+        {
+          "title": "Prominent drug trafficker on the run after court blunder forces his release from high-security prison in France",
+          "source": "CBS News",
+          "time": "6h ago",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMnBkcjdyQmZkV1lIU3Nhbmd1ZDNuMUVGOWJPam04U2lfOWNLc2xTLUo0NWgyNnZiSGdKT1hIZURGRXhiR25oZmhVQWdibXRybG9CYXJ1WVZKdlE4bENZdVo4N0dFdVlBQl9ZODB3MU13dEVtdUxoRTQzd1dXTXlZaDc1WFl6dEZaVGh4QmFBMzlkQ0JUZkln?oc=5"
+        },
+        {
+          "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+          "source": "The New York Times",
+          "time": "5h ago",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82TTR0M3hoay0wOXREWnduZk0yOUZTTzJFbjRLSmhWZHFDLWNfV2FYcGRXZzdPMnVrSDlqRmdHZ0NWMVhDWGdvdUVDMzc3SDBCbjczaGIxa0wwTWw5ZGhJSWF5cUJlN3NfOWQyU1UzTHVaR2NfWXRuSzVuMGVaS3c?oc=5"
+        }
+      ]
     },
     {
       "label": "The Triangle",
       "color": "var(--dial-sage)",
-      "stories": []
+      "stories": [
+        {
+          "title": "City Offices Closed for New Year's Day Holiday",
+          "source": "RaleighNC.gov",
+          "time": "5h ago",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TVWIyV0ZOM0RGajBJT1RXM2JXNzhNSVJtWXJpUGNkTkhDaUlsLXJldEhQU05BRG96WXkyVGs5SkRkRDQzTXppSkJZa3hPWlhFWmFQRUJ2TDF2ZTJIeERsXzZGSHktZ3FxcUdrZHM2c1NrTEpxZy1ESkR3?oc=5"
+        },
+        {
+          "title": "NC Drought 2026: Despite recent rain, Durham plans to keep water restrictions in place as Lake Michie, Little River recovers",
+          "source": "ABC11 News",
+          "time": "2h ago",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRFI5TWFEaUZkOGduR29PbzltSVRuQktxeXE4WW0yMWNrZUJtVlNYSThldDZfWDZSWlBNam5JN3FBSHBTRU50TDlzRHEzeUtTMjJFTVE4VXJfeHRnREtENDVrWUJxZ1R1clRZZS13VWVkZzRkRkllTWlFVXFFRDlXaE5hX0ZudUJRV2toWHlmQUdLejdfblNqMzlHYWU4TERYeWxicm1IWFJQcWRNSzBXeG1MQzh3d1dWRV9XYmlYdHVaeDhmdUJTNk5YYWJNV3FfM0Y0X3U3WXV3bS0zb0HSAeMBQVVfeXFMT093T04wd21yTWcwdTlGdXBpRkRKRkFlV2Z4dWdyMk4wMXpPZ0R6YzhaQ0NZTGNDR2JvWVJhVjVHMlQwVlBVdGJEMk1wbEdibV8zT2JoXzlWZHRzVGJRWHk1TURRN3NVY3hsa3RuajNsbjBuY2ZQN1B1WjhOZGdhRnZKR3ZWX19YZDBzeDFRUDNveVBiYk14Q0lXS0tKUjlIYWc3cEhYRGhOY2Y0Z2l6SmxDa19lVlZMRzltTGljZWxLZ19CMU90dzNsNVRmQjh6dVFVcm1nYXhQMzMxbnV0cEtmYXc?oc=5"
+        },
+        {
+          "title": "Raleigh's First Night replacing fireworks with laser light show",
+          "source": "WRAL",
+          "time": "1h ago",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2UzMkY3S0trcTZ2WmFDZnJCRDBLVzAyZ0JVRkJIY190UnVBc2hSVlpNdUZCYkFQWUp3TWRQQUdBUGlxaVFmaFlBX0JqMlBGcm5MdnI4dkJJb3A0Z1BXNzc5Nm9mTEt4WTVXZWlLOHIzbm1CMEVRampyUHhlN1RzajVVYy03ZGxFZWhoamRRck1QYzJ0bUR3OUdITlhDRF80NW8tVjRfaVZxa3pI?oc=5"
+        },
+        {
+          "title": "The N&O’s favorite photos of 2026, from the Canes’ roar to peace from monks’ walk",
+          "source": "Raleigh News & Observer",
+          "time": "5h ago",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRRTM1N0FrNUpISFFFbVBpMDRQVHdqRHZIVmF4bEVEOWYyMHhwLU1uTlU0clc4aGEtSXRNa0I4UU9MMEVnZ2dXbUpwTUh4emxpQ0ktc2xBcU5JSVB5Tm9qVTF1bmF1YU9VMk9waXFn0gFuQVVfeXFMTmJsTXBqdThxZGVnWHRqSHZRWGY5ZWdYNENKUWhFVWVkRUVFOEE3cDgzYWVrcnFEcDFZTnRrbm9KNDQxZVZTcGNuanpicDJfX0JIUDhSanlYd21GaDVMOVJJUVQ4WGloT1VDTzFnYlE?oc=5"
+        },
+        {
+          "title": "Obituary for Billy Ray Stewart",
+          "source": "Lea Funeral Home",
+          "time": "20h ago",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4Um9YZnMyRGJnbGdZQ1NwLW94VUd5OURuWUwwVFJXUURfVlJVcGs5T3oydFFubGp0enprdmJYeEp1Q1NVZzZjc1JQNHRrNGxlX2lXcUFMQThHZmNsTTU2U01OWQ?oc=5"
+        },
+        {
+          "title": "Wrestling Opens 2027 At Soldier Salute This Weekend",
+          "source": "University of North Carolina Athletics",
+          "time": "10h ago",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVkpwSDVTbEp6Yk1kUjFzVlJOWVBRT19rV2pSVURBVU14c1d3cnpfems0OTBLU3hxY1JnaFNhbHM1U2FENG5nMXZOUGU1T1JQQXg5T29CLVM2U0w2MEtJcGhBaHNIRE5MMUtYVG9IWVExVXFSeWJKR1BEZ2ZBem9Oc3gzS1BGOE01Y3B2TVd3eFQ?oc=5"
+        }
+      ]
     }
   ]
 }
