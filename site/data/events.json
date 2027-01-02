@@ -5,176 +5,34 @@
       "label": "Today",
       "items": [
         {
-          "title": "Bold Cab",
-          "where": "Slim's Dive Bar · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "Epic Adventures from Narnia & More",
-          "where": "Martin Marietta Center for the Performing Arts · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "Fun-Sized Fridays",
-          "where": "Saving Grace · Wake Forest",
-          "line": "Today"
-        },
-        {
-          "title": "Live Music: Maskell Freeman Band",
-          "where": "Peak of the Vine · Apex",
-          "line": "Today"
-        },
-        {
-          "title": "Maskell Freeman Band",
-          "where": "Peak of the Vine · Apex",
-          "line": "Today"
-        },
-        {
-          "title": "Red Grant",
-          "where": "Raleigh Improv · Cary",
-          "line": "Today"
-        },
-        {
-          "title": "Aviator Brewing Company Tours",
-          "where": "Fuquay-Varina",
-          "line": "Today"
-        },
-        {
-          "title": "Cary Farmers Market 2027",
-          "where": "East Park Street · Cary",
+          "title": "FestiBull of Lights",
+          "where": "Durham",
           "line": "Today"
         }
       ]
     },
     {
       "label": "This Week",
-      "items": [
-        {
-          "title": "Inky Jepson",
-          "where": "Slim's Dive Bar · Raleigh",
-          "line": "Sun · Jan 3"
-        },
-        {
-          "title": "Knitting Level 1: Intro To Knitting",
-          "where": "Craft Habit · Raleigh",
-          "line": "Sun · Jan 3"
-        },
-        {
-          "title": "Book Club Against Authoritarianism",
-          "where": "Page 158 Books · Wake Forest",
-          "line": "Sun · Jan 3"
-        },
-        {
-          "title": "Little Fentonian Skate the Square",
-          "where": "Fenton Square · Cary",
-          "line": "Jan 3 – Feb 7"
-        },
-        {
-          "title": "Moon Suncatcher Workshop",
-          "where": "Bear Hands Cozy Creative Crafts · Apex",
-          "line": "Jan 3 – Mar 13"
-        },
-        {
-          "title": "Candle Making",
-          "where": "DCP Academy Pavilion · Cary",
-          "line": "Mon · Jan 4"
-        },
-        {
-          "title": "Retirement is More than a Math Problem",
-          "where": "Morrisville Senior Center · Morrisville",
-          "line": "Tue · Jan 5"
-        },
-        {
-          "title": "Science Nights - Dr. Michael Taveirne: Agar Art",
-          "where": "Foxtail Coffee Co. (Apex) · Apex",
-          "line": "Tue · Jan 5"
-        }
-      ]
+      "items": []
     },
     {
       "label": "This Month",
       "items": [
         {
-          "title": "Blacklight Pottery Painting with Cozy Panda",
-          "where": "South Line Brewing Co · Cary",
+          "title": "Pacifica Quartet",
+          "where": "Durham",
           "line": "Sun · Jan 10"
         },
         {
-          "title": "Buzzard Company w/ Autumn House, Bottom Shelf",
-          "where": "The Pour House Music Hall & Record Shop · Raleigh",
-          "line": "Sun · Jan 10"
-        },
-        {
-          "title": "Chunky Knit Blanket Workshop",
-          "where": "Wine & Design Raleigh · Raleigh",
-          "line": "Sun · Jan 10"
-        },
-        {
-          "title": "Jane Austen's Sense and Sensibility Bookbinding Workshop",
-          "where": "Bear Hands Cozy Creative Crafts · Apex",
-          "line": "Sun · Jan 10"
-        },
-        {
-          "title": "Original artwork reveal",
-          "where": "Saint Andrews Presbyterian Church · RALEIGH",
-          "line": "Sun · Jan 10"
-        },
-        {
-          "title": "Invasive Plant Removal Workday",
-          "where": "Apex Community Park · Apex",
-          "line": "Jan 10 – Jan 24"
-        },
-        {
-          "title": "Groundhog Day",
-          "where": "White Deer Park · Garner",
-          "line": "Tue · Feb 2"
+          "title": "Birds of North America",
+          "where": "Durham",
+          "line": "Thu · Jan 14"
         }
       ]
     },
     {
       "label": "This Year",
-      "items": [
-        {
-          "title": "Airshow",
-          "where": "The Pour House Music Hall & Record Shop · Raleigh",
-          "line": "Wed · Feb 3"
-        },
-        {
-          "title": "Battle of Piedmont",
-          "where": "The Loading Dock - 1053 · Raleigh",
-          "line": "Wed · Feb 3"
-        },
-        {
-          "title": "Tai Chi: Downtown Cary Park",
-          "where": "DCP Gathering House · Cary",
-          "line": "Wed · Feb 3"
-        },
-        {
-          "title": "Winter Bird Adventure",
-          "where": "Downtown Cary Park Guest Services · Cary",
-          "line": "Wed · Feb 3"
-        },
-        {
-          "title": "Media Explorations",
-          "where": "Wake Forest Renaissance Centre for the Arts · Wake Forest",
-          "line": "Feb 3 – Feb 24"
-        },
-        {
-          "title": "Engage Apex Expo",
-          "where": "Apex Senior Center · Apex",
-          "line": "Thu · Feb 4"
-        },
-        {
-          "title": "An Evening with Pressley Laton",
-          "where": "The Wake Forest Listening Room · Wake Forest",
-          "line": "Fri · Feb 5"
-        },
-        {
-          "title": "Arrival - The Music of Journey",
-          "where": "Holly Springs Cultural Center · Holly Springs",
-          "line": "Sat · Feb 6"
-        }
-      ]
+      "items": []
     }
   ]
 }
