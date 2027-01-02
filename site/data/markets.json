@@ -1,5 +1,5 @@
 {
-  "meta": "2-year performance · quotes as of 17:07 ET",
+  "meta": "2-year performance · quotes as of 00:52 ET",
   "groups": [
     {
       "label": "Metals",
@@ -752,8 +752,8 @@
         {
           "name": "USD / INR",
           "sub": "Spot",
-          "price": 93.555,
-          "changePct": 9.190281577380421,
+          "price": 93.55,
+          "changePct": 9.184445957607167,
           "series": [
             85.68070220947266,
             86.21109771728516,
@@ -807,7 +807,7 @@
             92.91519927978516,
             92.72730255126953,
             92.37640380859375,
-            93.555
+            93.55
           ]
         }
       ]

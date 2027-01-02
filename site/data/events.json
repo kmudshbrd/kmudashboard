@@ -5,18 +5,13 @@
       "label": "Today",
       "items": [
         {
-          "title": "Big Something After Party w/ Dr. Bacon",
-          "where": "The Pour House Music Hall & Record Shop · Raleigh",
+          "title": "Bold Cab",
+          "where": "Slim's Dive Bar · Raleigh",
           "line": "Today"
         },
         {
-          "title": "Congress The Band",
-          "where": "The Ritz · Raleigh",
-          "line": "Today"
-        },
-        {
-          "title": "First Walk 2027",
-          "where": "Cary Parkway Pedestrian Bridge · Cary",
+          "title": "Epic Adventures from Narnia & More",
+          "where": "Martin Marietta Center for the Performing Arts · Raleigh",
           "line": "Today"
         },
         {
@@ -25,23 +20,28 @@
           "line": "Today"
         },
         {
-          "title": "Fantasy Lake Christmas",
-          "where": "Fantasy Lake Adventure Park · Wake Forest",
+          "title": "Live Music: Maskell Freeman Band",
+          "where": "Peak of the Vine · Apex",
           "line": "Today"
         },
         {
-          "title": "Friday Night Party with DJ Brian Joseph",
-          "where": "The Backyard Bar · Apex",
+          "title": "Maskell Freeman Band",
+          "where": "Peak of the Vine · Apex",
           "line": "Today"
         },
         {
-          "title": "Morrisville Senior Center - Crafted Connections",
-          "where": "Morrisville Senior Center · Morrisville",
+          "title": "Red Grant",
+          "where": "Raleigh Improv · Cary",
           "line": "Today"
         },
         {
-          "title": "Open Mic Night in the Barn",
-          "where": "Haven of Knightdale · Knightdale",
+          "title": "Aviator Brewing Company Tours",
+          "where": "Fuquay-Varina",
+          "line": "Today"
+        },
+        {
+          "title": "Cary Farmers Market 2027",
+          "where": "East Park Street · Cary",
           "line": "Today"
         }
       ]
@@ -50,44 +50,44 @@
       "label": "This Week",
       "items": [
         {
-          "title": "Bold Cab",
+          "title": "Inky Jepson",
           "where": "Slim's Dive Bar · Raleigh",
-          "line": "Sat · Jan 2"
+          "line": "Sun · Jan 3"
         },
         {
-          "title": "Epic Adventures from Narnia & More",
-          "where": "Martin Marietta Center for the Performing Arts · Raleigh",
-          "line": "Sat · Jan 2"
+          "title": "Knitting Level 1: Intro To Knitting",
+          "where": "Craft Habit · Raleigh",
+          "line": "Sun · Jan 3"
         },
         {
-          "title": "Live Music: Maskell Freeman Band",
-          "where": "Peak of the Vine · Apex",
-          "line": "Sat · Jan 2"
+          "title": "Book Club Against Authoritarianism",
+          "where": "Page 158 Books · Wake Forest",
+          "line": "Sun · Jan 3"
         },
         {
-          "title": "Maskell Freeman Band",
-          "where": "Peak of the Vine · Apex",
-          "line": "Sat · Jan 2"
+          "title": "Little Fentonian Skate the Square",
+          "where": "Fenton Square · Cary",
+          "line": "Jan 3 – Feb 7"
         },
         {
-          "title": "Aviator Brewing Company Tours",
-          "where": "Fuquay-Varina",
-          "line": "Sat · Jan 2"
+          "title": "Moon Suncatcher Workshop",
+          "where": "Bear Hands Cozy Creative Crafts · Apex",
+          "line": "Jan 3 – Mar 13"
         },
         {
-          "title": "Cary Farmers Market 2027",
-          "where": "East Park Street · Cary",
-          "line": "Sat · Jan 2"
+          "title": "Candle Making",
+          "where": "DCP Academy Pavilion · Cary",
+          "line": "Mon · Jan 4"
         },
         {
-          "title": "Holly Springs Farmers Market 2027",
-          "where": "Holly Springs Farmers Market · Holly Springs",
-          "line": "Sat · Jan 2"
+          "title": "Retirement is More than a Math Problem",
+          "where": "Morrisville Senior Center · Morrisville",
+          "line": "Tue · Jan 5"
         },
         {
-          "title": "Saturday Night Lites",
-          "where": "Haven of Knightdale · Knightdale",
-          "line": "Sat · Jan 2"
+          "title": "Science Nights - Dr. Michael Taveirne: Agar Art",
+          "where": "Foxtail Coffee Co. (Apex) · Apex",
+          "line": "Tue · Jan 5"
         }
       ]
     },
@@ -95,39 +95,39 @@
       "label": "This Month",
       "items": [
         {
-          "title": "Candlelight: Queen vs. ABBA",
-          "where": "The Rialto · Raleigh",
-          "line": "Sat · Jan 9"
+          "title": "Blacklight Pottery Painting with Cozy Panda",
+          "where": "South Line Brewing Co · Cary",
+          "line": "Sun · Jan 10"
         },
         {
-          "title": "Chicken Ranch Road Show",
-          "where": "Slim's Dive Bar · Raleigh",
-          "line": "Sat · Jan 9"
+          "title": "Buzzard Company w/ Autumn House, Bottom Shelf",
+          "where": "The Pour House Music Hall & Record Shop · Raleigh",
+          "line": "Sun · Jan 10"
         },
         {
-          "title": "Heather Rogers",
-          "where": "Peak of the Vine · Apex",
-          "line": "Sat · Jan 9"
+          "title": "Chunky Knit Blanket Workshop",
+          "where": "Wine & Design Raleigh · Raleigh",
+          "line": "Sun · Jan 10"
         },
         {
-          "title": "Martini Stained Glass Workshop at Wine & Design Apex",
-          "where": "Wine & Design Apex · Apex",
-          "line": "Sat · Jan 9"
+          "title": "Jane Austen's Sense and Sensibility Bookbinding Workshop",
+          "where": "Bear Hands Cozy Creative Crafts · Apex",
+          "line": "Sun · Jan 10"
         },
         {
-          "title": "Repair Cafe Workshop",
-          "where": "Kirk of Kildaire, Presbyterian · Cary",
-          "line": "Sat · Jan 9"
+          "title": "Original artwork reveal",
+          "where": "Saint Andrews Presbyterian Church · RALEIGH",
+          "line": "Sun · Jan 10"
         },
         {
-          "title": "Lunar Lab",
-          "where": "Town of Morrisville · Morrisville",
-          "line": "Mon · Feb 1"
+          "title": "Invasive Plant Removal Workday",
+          "where": "Apex Community Park · Apex",
+          "line": "Jan 10 – Jan 24"
         },
         {
-          "title": "DanceFit Sculpt 2027",
-          "where": "DCP Gathering House · Cary",
-          "line": "Mon · Feb 1"
+          "title": "Groundhog Day",
+          "where": "White Deer Park · Garner",
+          "line": "Tue · Feb 2"
         }
       ]
     },
@@ -135,23 +135,13 @@
       "label": "This Year",
       "items": [
         {
-          "title": "Groundhog Day",
-          "where": "White Deer Park · Garner",
-          "line": "Tue · Feb 2"
-        },
-        {
-          "title": "Palm Springs Weekend + Martini Night",
-          "where": "The Rialto Theatre · Raleigh",
-          "line": "Tue · Feb 2"
-        },
-        {
-          "title": "Science Nights - Dr. John Godwin - Hormones, Attraction, and Bonding in the Natural World",
-          "where": "Foxtail Coffee Co. (Apex) · Apex",
-          "line": "Tue · Feb 2"
-        },
-        {
           "title": "Airshow",
           "where": "The Pour House Music Hall & Record Shop · Raleigh",
+          "line": "Wed · Feb 3"
+        },
+        {
+          "title": "Battle of Piedmont",
+          "where": "The Loading Dock - 1053 · Raleigh",
           "line": "Wed · Feb 3"
         },
         {
@@ -173,6 +163,16 @@
           "title": "Engage Apex Expo",
           "where": "Apex Senior Center · Apex",
           "line": "Thu · Feb 4"
+        },
+        {
+          "title": "An Evening with Pressley Laton",
+          "where": "The Wake Forest Listening Room · Wake Forest",
+          "line": "Fri · Feb 5"
+        },
+        {
+          "title": "Arrival - The Music of Journey",
+          "where": "Holly Springs Cultural Center · Holly Springs",
+          "line": "Sat · Feb 6"
         }
       ]
     }
